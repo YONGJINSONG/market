@@ -1,25 +1,9 @@
 {
-  "generated_at": "2026-11-30T21:25:45Z",
+  "generated_at": "2026-12-02T07:43:16Z",
   "sourceUrl": "https://eindex.krx.co.kr/contents/GLB/05/0502/0502030101/GLB0502030101T2.jsp?upmidCd=0202&idxCd=1300&idxId=O2901P",
-  "fromdate": "20251201",
-  "todate": "20261201",
+  "fromdate": "20251202",
+  "todate": "20261202",
   "output": [
-    {
-      "trd_dd": "2025/12/01",
-      "clsprc_idx": "31.55",
-      "fluc_tp_cd": "1",
-      "cmpprevdd_idx": "1.31",
-      "fluc_rt": "4.33",
-      "div_yd": "0.00",
-      "wt_per": "0.00",
-      "wt_stkprc_netasst_rto": "0.00",
-      "opnprc_idx": "31.00",
-      "hgprc_idx": "32.01",
-      "lwprc_idx": "30.73",
-      "acc_trdvol": "0",
-      "acc_trdval": "0",
-      "mktcap": "0"
-    },
     {
       "trd_dd": "2025/12/02",
       "clsprc_idx": "29.73",
@@ -3904,6 +3888,22 @@
       "opnprc_idx": "56.30",
       "hgprc_idx": "58.29",
       "lwprc_idx": "53.05",
+      "acc_trdvol": "0",
+      "acc_trdval": "0",
+      "mktcap": "0"
+    },
+    {
+      "trd_dd": "2026/12/01",
+      "clsprc_idx": "51.02",
+      "fluc_tp_cd": "2",
+      "cmpprevdd_idx": "2.04",
+      "fluc_rt": "-3.84",
+      "div_yd": "0.00",
+      "wt_per": "0.00",
+      "wt_stkprc_netasst_rto": "0.00",
+      "opnprc_idx": "52.64",
+      "hgprc_idx": "52.64",
+      "lwprc_idx": "50.95",
       "acc_trdvol": "0",
       "acc_trdval": "0",
       "mktcap": "0"

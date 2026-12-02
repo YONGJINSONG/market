@@ -1,15 +1,11 @@
 {
-  "generated_at": "2026-11-30T21:25:46Z",
+  "generated_at": "2026-12-02T07:43:16Z",
   "benchmark": "SPY",
   "sectors": [
     {
       "name": "Technology",
       "symbol": "XLK",
       "trail": [
-        {
-          "rsRatio": 100.13,
-          "rsMomentum": 104.17
-        },
         {
           "rsRatio": 97.63,
           "rsMomentum": 97.51
@@ -23,8 +19,12 @@
           "rsMomentum": 101.6
         },
         {
-          "rsRatio": 99.99,
-          "rsMomentum": 100.81
+          "rsRatio": 99.84,
+          "rsMomentum": 100.65
+        },
+        {
+          "rsRatio": 101.21,
+          "rsMomentum": 101.37
         }
       ]
     },
@@ -32,10 +32,6 @@
       "name": "Health Care",
       "symbol": "XLV",
       "trail": [
-        {
-          "rsRatio": 99.08,
-          "rsMomentum": 96.75
-        },
         {
           "rsRatio": 102.29,
           "rsMomentum": 103.25
@@ -49,8 +45,12 @@
           "rsMomentum": 98.49
         },
         {
-          "rsRatio": 99.22,
-          "rsMomentum": 99.05
+          "rsRatio": 99.07,
+          "rsMomentum": 98.9
+        },
+        {
+          "rsRatio": 97.26,
+          "rsMomentum": 98.17
         }
       ]
     },
@@ -58,10 +58,6 @@
       "name": "Financials",
       "symbol": "XLF",
       "trail": [
-        {
-          "rsRatio": 99.14,
-          "rsMomentum": 97.39
-        },
         {
           "rsRatio": 100.4,
           "rsMomentum": 101.28
@@ -75,8 +71,12 @@
           "rsMomentum": 99.33
         },
         {
-          "rsRatio": 99.48,
-          "rsMomentum": 98.97
+          "rsRatio": 99.4,
+          "rsMomentum": 98.89
+        },
+        {
+          "rsRatio": 98.74,
+          "rsMomentum": 99.34
         }
       ]
     },
@@ -84,10 +84,6 @@
       "name": "Energy",
       "symbol": "XLE",
       "trail": [
-        {
-          "rsRatio": 97.56,
-          "rsMomentum": 94.43
-        },
         {
           "rsRatio": 98.85,
           "rsMomentum": 101.33
@@ -101,8 +97,12 @@
           "rsMomentum": 99.68
         },
         {
-          "rsRatio": 99.93,
-          "rsMomentum": 100.56
+          "rsRatio": 99.78,
+          "rsMomentum": 100.4
+        },
+        {
+          "rsRatio": 100.42,
+          "rsMomentum": 100.64
         }
       ]
     },
@@ -110,10 +110,6 @@
       "name": "Consumer Discretionary",
       "symbol": "XLY",
       "trail": [
-        {
-          "rsRatio": 100.65,
-          "rsMomentum": 99.23
-        },
         {
           "rsRatio": 101.68,
           "rsMomentum": 101.02
@@ -127,8 +123,12 @@
           "rsMomentum": 100.13
         },
         {
-          "rsRatio": 101.09,
-          "rsMomentum": 99.48
+          "rsRatio": 100.93,
+          "rsMomentum": 99.33
+        },
+        {
+          "rsRatio": 100.74,
+          "rsMomentum": 99.81
         }
       ]
     },
@@ -136,10 +136,6 @@
       "name": "Consumer Staples",
       "symbol": "XLP",
       "trail": [
-        {
-          "rsRatio": 100.82,
-          "rsMomentum": 95.08
-        },
         {
           "rsRatio": 102.46,
           "rsMomentum": 101.63
@@ -153,8 +149,12 @@
           "rsMomentum": 98.26
         },
         {
-          "rsRatio": 98.48,
-          "rsMomentum": 97.74
+          "rsRatio": 98.38,
+          "rsMomentum": 97.64
+        },
+        {
+          "rsRatio": 97.03,
+          "rsMomentum": 98.63
         }
       ]
     },
@@ -162,10 +162,6 @@
       "name": "Industrials",
       "symbol": "XLI",
       "trail": [
-        {
-          "rsRatio": 100.02,
-          "rsMomentum": 99.2
-        },
         {
           "rsRatio": 99.99,
           "rsMomentum": 99.96
@@ -179,8 +175,12 @@
           "rsMomentum": 99.82
         },
         {
-          "rsRatio": 100.97,
-          "rsMomentum": 100.15
+          "rsRatio": 100.85,
+          "rsMomentum": 100.03
+        },
+        {
+          "rsRatio": 101.58,
+          "rsMomentum": 100.72
         }
       ]
     },
@@ -188,10 +188,6 @@
       "name": "Materials",
       "symbol": "XLB",
       "trail": [
-        {
-          "rsRatio": 99.42,
-          "rsMomentum": 98.76
-        },
         {
           "rsRatio": 100.54,
           "rsMomentum": 101.13
@@ -205,8 +201,12 @@
           "rsMomentum": 99.86
         },
         {
-          "rsRatio": 101.17,
-          "rsMomentum": 98.67
+          "rsRatio": 101.06,
+          "rsMomentum": 98.57
+        },
+        {
+          "rsRatio": 99.9,
+          "rsMomentum": 98.85
         }
       ]
     },
@@ -214,10 +214,6 @@
       "name": "Utilities",
       "symbol": "XLU",
       "trail": [
-        {
-          "rsRatio": 101.19,
-          "rsMomentum": 96.62
-        },
         {
           "rsRatio": 101.52,
           "rsMomentum": 100.32
@@ -231,8 +227,12 @@
           "rsMomentum": 98.32
         },
         {
-          "rsRatio": 98.99,
-          "rsMomentum": 98.95
+          "rsRatio": 98.86,
+          "rsMomentum": 98.81
+        },
+        {
+          "rsRatio": 98.82,
+          "rsMomentum": 99.96
         }
       ]
     },
@@ -240,10 +240,6 @@
       "name": "Real Estate",
       "symbol": "XLRE",
       "trail": [
-        {
-          "rsRatio": 99.75,
-          "rsMomentum": 96.48
-        },
         {
           "rsRatio": 101.37,
           "rsMomentum": 101.63
@@ -257,8 +253,12 @@
           "rsMomentum": 98.7
         },
         {
-          "rsRatio": 99.21,
-          "rsMomentum": 98.38
+          "rsRatio": 99.06,
+          "rsMomentum": 98.23
+        },
+        {
+          "rsRatio": 98.08,
+          "rsMomentum": 99.02
         }
       ]
     },
@@ -266,10 +266,6 @@
       "name": "Communication Services",
       "symbol": "XLC",
       "trail": [
-        {
-          "rsRatio": 99.78,
-          "rsMomentum": 98.86
-        },
         {
           "rsRatio": 100.98,
           "rsMomentum": 101.2
@@ -283,11 +279,15 @@
           "rsMomentum": 99.98
         },
         {
-          "rsRatio": 102.68,
-          "rsMomentum": 100.79
+          "rsRatio": 102.55,
+          "rsMomentum": 100.67
+        },
+        {
+          "rsRatio": 102.82,
+          "rsMomentum": 100.26
         }
       ]
     }
   ],
-  "lastUpdated": "2026-11-30T21:25:46Z"
+  "lastUpdated": "2026-12-02T07:43:16Z"
 }
