@@ -1,11 +1,27 @@
 {
-  "generated_at": "2026-12-02T07:36:59Z",
+  "generated_at": "2026-12-03T09:24:52Z",
   "source": {
     "provider": "Google News RSS",
     "endpoint": "https://news.google.com/rss/search?q=stock+market+OR+economy+OR+inflation+OR+federal+reserve&hl=en-US&gl=US&ceid=US%3Aen",
     "query": "stock market OR economy OR inflation OR federal reserve"
   },
   "items": [
+    {
+      "title": "The Federal Reserve sends a troubling signal to S&P 500 investors - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMHBkTlFOR3NvTndZZ2JBMmFua2ttcURWb2d6c2FuRElvMm9xMWtQcm5fSS1YcWg2VEhHbGlpbUFpSVpEM2F3NXBZS21KVEk4UXJOZHk3eVFfNzFpblA3dlFab2NTcDBDaGRRSm5TeTZjSWxSTEI0Z2doVFdmVTRZNS04NWF2WU9jWXk5dTREU2FmaEU5aGtpUE9VZHBwUQ?oc=5",
+      "source": "Yahoo Finance",
+      "published_at": "Sat, 28 Nov 2026 02:37:00 GMT",
+      "summary": "The Federal Reserve sends a troubling signal to S&P 500 investors Yahoo Finance",
+      "guid": "CBMingFBVV95cUxOMHBkTlFOR3NvTndZZ2JBMmFua2ttcURWb2d6c2FuRElvMm9xMWtQcm5fSS1YcWg2VEhHbGlpbUFpSVpEM2F3NXBZS21KVEk4UXJOZHk3eVFfNzFpblA3dlFab2NTcDBDaGRRSm5TeTZjSWxSTEI0Z2doVFdmVTRZNS04NWF2WU9jWXk5dTREU2FmaEU5aGtpUE9VZHBwUQ"
+    },
+    {
+      "title": "Will the Fed ‘shock people’ at its December 2026 meeting? Fed’s Waller thinks a half-point hike may be needed - Chase Bank",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeHBOQ2lWZlFzc1MyMnZsUmpMbzFyd2tHVUVnZFhvcm02bnhWcnBYRVdWQUc3VXE2MG9xV0dhS0JKX19UdlE5S1pDNVBrNEN5WEtzc2V4a0J3V0dsUXhFM05FR0VLOHhQSHhXUjhkVGE2WWs4d0UzM2FfVDE4dWpDTkpGYzhrWF9PUHZ5V0l3YmtBSG5tLTZkM1pkdEFjNVJZbXRxQmRtSG5NczdITUlxQjFWYmtwOWhad1BJTDBhRTZRZGRaa3hYN3loLTk1d0lfdGpXcw?oc=5",
+      "source": "Chase Bank",
+      "published_at": "Wed, 02 Dec 2026 17:40:10 GMT",
+      "summary": "Will the Fed ‘shock people’ at its December 2026 meeting? Fed’s Waller thinks a half-point hike may be needed Chase Bank",
+      "guid": "CBMi1AFBVV95cUxNeHBOQ2lWZlFzc1MyMnZsUmpMbzFyd2tHVUVnZFhvcm02bnhWcnBYRVdWQUc3VXE2MG9xV0dhS0JKX19UdlE5S1pDNVBrNEN5WEtzc2V4a0J3V0dsUXhFM05FR0VLOHhQSHhXUjhkVGE2WWs4d0UzM2FfVDE4dWpDTkpGYzhrWF9PUHZ5V0l3YmtBSG5tLTZkM1pkdEFjNVJZbXRxQmRtSG5NczdITUlxQjFWYmtwOWhad1BJTDBhRTZRZGRaa3hYN3loLTk1d0lfdGpXcw"
+    },
     {
       "title": "The Fed Shouldn’t Raise Interest Rates? Get a Grip - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMnpTZFpJSmFoWk83MU43anRTbU1uVDZMVVRQSnVueFNjZ3hKbHlaOWJLSjdnZ1RkMVVRUDZldmhVMnQ1TGR2TTdzT3JfREVucmkxeWU0eVVKc29LMUE0M2VoT09ZVnExSUlhQWVKX2JKbmp6SXpkNUlUUjdiNThhdEs2dTlDckp4MmR6SEtPelI1YzhDeXhGZkNYWVJlYjNMY2JpZ3g5WHlHZWwzSHAxVWF5ZkREQlZiLWxabA?oc=5",
@@ -15,76 +31,60 @@
       "guid": "CBMivAFBVV95cUxNMnpTZFpJSmFoWk83MU43anRTbU1uVDZMVVRQSnVueFNjZ3hKbHlaOWJLSjdnZ1RkMVVRUDZldmhVMnQ1TGR2TTdzT3JfREVucmkxeWU0eVVKc29LMUE0M2VoT09ZVnExSUlhQWVKX2JKbmp6SXpkNUlUUjdiNThhdEs2dTlDckp4MmR6SEtPelI1YzhDeXhGZkNYWVJlYjNMY2JpZ3g5WHlHZWwzSHAxVWF5ZkREQlZiLWxabA"
     },
     {
-      "title": "Dec 9 Could Be A Huge Day For The Stock Market - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMFpHUEMtRnpHOFY2cUUweFEwRUw4c2RvTWJScDMyZUJWZ2l4YU9NZjBjQWR0S25leTkyZGd3YXBvLUZsUUt0N1FjWTdxbjF5RGlhTll5eFZkdWlPcl9TeHdGWElqYm5PWUtRZzdiNEJOekF4S3dFZ1VzdHFMd09yUW40SHl1Q2RDNFk1YTl5XzgyT0U?oc=5",
-      "source": "The Motley Fool",
-      "published_at": "Tue, 01 Dec 2026 22:30:02 GMT",
-      "summary": "Dec 9 Could Be A Huge Day For The Stock Market The Motley Fool",
-      "guid": "CBMikwFBVV95cUxQMFpHUEMtRnpHOFY2cUUweFEwRUw4c2RvTWJScDMyZUJWZ2l4YU9NZjBjQWR0S25leTkyZGd3YXBvLUZsUUt0N1FjWTdxbjF5RGlhTll5eFZkdWlPcl9TeHdGWElqYm5PWUtRZzdiNEJOekF4S3dFZ1VzdHFMd09yUW40SHl1Q2RDNFk1YTl5XzgyT0U"
-    },
-    {
-      "title": "AI stocks rebound, yields rise ahead of jobs data - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSlNhVWJ6cUhZakRqaVBXM3R3MURZWkdyaUxNdWhPX1p4QlpkMnJ0Y2VkRllkbEVJcGVjREdsTEJ3eEsyTi1OZVRLNWhtWU5PTUMzTklROGlCMTItY21yYmVXMlFsSFNsRkQxT0hqRFFZeEpVM3c0WWxvMjFtYVBaajVUOTN2UktVenlnRHZzTlRNTjBIQVhnTlVjZVdTMm1VVFRFenVwOGtJUQ?oc=5",
-      "source": "Yahoo Finance",
-      "published_at": "Tue, 01 Dec 2026 15:43:29 GMT",
-      "summary": "AI stocks rebound, yields rise ahead of jobs data Yahoo Finance",
-      "guid": "CBMiqgFBVV95cUxPSlNhVWJ6cUhZakRqaVBXM3R3MURZWkdyaUxNdWhPX1p4QlpkMnJ0Y2VkRllkbEVJcGVjREdsTEJ3eEsyTi1OZVRLNWhtWU5PTUMzTklROGlCMTItY21yYmVXMlFsSFNsRkQxT0hqRFFZeEpVM3c0WWxvMjFtYVBaajVUOTN2UktVenlnRHZzTlRNTjBIQVhnTlVjZVdTMm1VVFRFenVwOGtJUQ"
-    },
-    {
-      "title": "Asian Stocks Rebound as Dollar Gains on Hawkish Federal Reserve Bets - Global Banking & Finance Review",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZnA1WnNIb3RacEdYZEozcHowczZma21EaW5NRGlqMHQ3c0ZZTE9SYVF0d0JDc1prdFozVEFxMV9pMXFUcUxkZ2ZzaXRfUTg4enpPazdiR1U2dEhSSGpSUlRub3VnWE90aEtITzJMdlhkWXZEZFhfc2dNbEw1cW9QVkdta3FxRk5mNm1uUmlwUU1tOFlPelBNM1BIRC1FZw?oc=5",
-      "source": "Global Banking & Finance Review",
-      "published_at": "Wed, 02 Dec 2026 03:01:19 GMT",
-      "summary": "Asian Stocks Rebound as Dollar Gains on Hawkish Federal Reserve Bets Global Banking & Finance Review",
-      "guid": "CBMingFBVV95cUxNZnA1WnNIb3RacEdYZEozcHowczZma21EaW5NRGlqMHQ3c0ZZTE9SYVF0d0JDc1prdFozVEFxMV9pMXFUcUxkZ2ZzaXRfUTg4enpPazdiR1U2dEhSSGpSUlRub3VnWE90aEtITzJMdlhkWXZEZFhfc2dNbEw1cW9QVkdta3FxRk5mNm1uUmlwUU1tOFlPelBNM1BIRC1FZw"
-    },
-    {
-      "title": "Fed set to finalize 'Basel' bank capital rules by end of year - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVUl5ZXZIOXBBRWZWbkt2clNNeFQ3bUtfamVzUFh4QjhRUEl3clctSjB2U0VtekhkOTV1dVRFcGZUZW5pUFFDUGtZT05YMTljWmRCUmFPRnI2UnRKRHB2NWxSTXBpMldKaUw2VHhPcjZKM3I4RlE4ZXpRaENYWU8zcXh0SDJtMUZvb0lycHlZNk9DZXV1ZXE0eXlFdnZwd3Z0aGxiSQ?oc=5",
+      "title": "Fed to raise interest rates this month and again early next year - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA?oc=5",
       "source": "Reuters",
-      "published_at": "Tue, 01 Dec 2026 19:03:51 GMT",
-      "summary": "Fed set to finalize 'Basel' bank capital rules by end of year Reuters",
-      "guid": "CBMipAFBVV95cUxPVUl5ZXZIOXBBRWZWbkt2clNNeFQ3bUtfamVzUFh4QjhRUEl3clctSjB2U0VtekhkOTV1dVRFcGZUZW5pUFFDUGtZT05YMTljWmRCUmFPRnI2UnRKRHB2NWxSTXBpMldKaUw2VHhPcjZKM3I4RlE4ZXpRaENYWU8zcXh0SDJtMUZvb0lycHlZNk9DZXV1ZXE0eXlFdnZwd3Z0aGxiSQ"
+      "published_at": "Wed, 02 Dec 2026 13:49:09 GMT",
+      "summary": "Fed to raise interest rates this month and again early next year Reuters",
+      "guid": "CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA"
     },
     {
-      "title": "Why the housing slump hasn’t broken the U.S. economy: the stock market has replaced the American dream - MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbWhMRHRfdW5sWHFjRFRtclpNTEY1MDZqbno2aHdBUHZDdHItN0tWZTVveVZsYmVrSXZpbjUwSnktZGRUU0NCZEV0dDFocy1PdHR2UmtFWU1LS0NOeUNyam1XZU8wLXBlWGVFamtZenhENzBwUmhBb2JsUTdwWkVSd3JqWjdHcEJvNDNyVzFEeWNucEtKRXJWZld2ZUlmamNtRXBHdTB3UXNURmIxRWhxMzBkdGpiM2t4OGlfcHdENGZvbVA5eGRPb3FpZEFCc2hfT0RXWjdxQXJZdw?oc=5",
-      "source": "MarketWatch",
-      "published_at": "Tue, 01 Dec 2026 13:16:00 GMT",
-      "summary": "Why the housing slump hasn’t broken the U.S. economy: the stock market has replaced the American dream MarketWatch",
-      "guid": "CBMi2gFBVV95cUxPbWhMRHRfdW5sWHFjRFRtclpNTEY1MDZqbno2aHdBUHZDdHItN0tWZTVveVZsYmVrSXZpbjUwSnktZGRUU0NCZEV0dDFocy1PdHR2UmtFWU1LS0NOeUNyam1XZU8wLXBlWGVFamtZenhENzBwUmhBb2JsUTdwWkVSd3JqWjdHcEJvNDNyVzFEeWNucEtKRXJWZld2ZUlmamNtRXBHdTB3UXNURmIxRWhxMzBkdGpiM2t4OGlfcHdENGZvbVA5eGRPb3FpZEFCc2hfT0RXWjdxQXJZdw"
+      "title": "Stock Market Today, Dec. 2: Opendoor Falls Ahead of Fed Meeting - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcG9VNGpkNmxUYzZ4WF9jSU5hWW13VDJPWUpmLUkzYnNoYTg2RXF2Sm5TYnhDbFdjSGc2WWNldmhvdzBNNzc1MzdwczFmUnZVZ0NaeFdueVpJYUZaaURFMHpXRUhmaTQyMFFBTzJQTTZPWXZUbkg5OEtNYzB1LUNzLUJ6V083cmNwbk5xQXRJYmNHSGdwQlJmS2JlT3NxWjdvbTdtclBoUExZb21QU1VsS2NOWXFBNHZHWjM3VE53?oc=5",
+      "source": "The Motley Fool",
+      "published_at": "Wed, 02 Dec 2026 23:34:24 GMT",
+      "summary": "Stock Market Today, Dec. 2: Opendoor Falls Ahead of Fed Meeting The Motley Fool",
+      "guid": "CBMivgFBVV95cUxQcG9VNGpkNmxUYzZ4WF9jSU5hWW13VDJPWUpmLUkzYnNoYTg2RXF2Sm5TYnhDbFdjSGc2WWNldmhvdzBNNzc1MzdwczFmUnZVZ0NaeFdueVpJYUZaaURFMHpXRUhmaTQyMFFBTzJQTTZPWXZUbkg5OEtNYzB1LUNzLUJ6V083cmNwbk5xQXRJYmNHSGdwQlJmS2JlT3NxWjdvbTdtclBoUExZb21QU1VsS2NOWXFBNHZHWjM3VE53"
     },
     {
-      "title": "US Federal Reserve ends FedGlobal ACH Payments and foreign and Canadian check processing - Beinsure",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yWmhEbHBKbGRmd3I3S0ZPdlJ4bXExTklEbDN6NmNHeVdTT1lmZUpIRHJiX2dLUjBQS25CN1ZrX3BGS3pyZFAwM0NwVmg5NHN5YnpPSU0zd1B5TGkxUnJHblU5X0ZDQ1lGWlViWHgwVnNMSWtiLTBuOVBKUHRWQQ?oc=5",
-      "source": "Beinsure",
-      "published_at": "Tue, 01 Dec 2026 20:31:04 GMT",
-      "summary": "US Federal Reserve ends FedGlobal ACH Payments and foreign and Canadian check processing Beinsure",
-      "guid": "CBMifkFVX3lxTE5yWmhEbHBKbGRmd3I3S0ZPdlJ4bXExTklEbDN6NmNHeVdTT1lmZUpIRHJiX2dLUjBQS25CN1ZrX3BGS3pyZFAwM0NwVmg5NHN5YnpPSU0zd1B5TGkxUnJHblU5X0ZDQ1lGWlViWHgwVnNMSWtiLTBuOVBKUHRWQQ"
+      "title": "Downside Risk to the Stock Market and Consumption - Federal Reserve Bank of Atlanta",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYTBzZEUwUk5XQmpmbTV4WWhEdWp2dGNxaGlJWE03aGFUQk13VFZVTjhUZ2dGOUVOSXFfOWR2X3FERkg3bDVXQmJfa3lIY2dXZ2hoUFgtNE9yWmY3SmprbEZUcmdCRVJfb3otWEpSTEJISkNNQTZBaUgxaUZ0cXF4Mmt5WFBieTQ5UlJjOVJUMFhlU3pZeW9Wc1FCTUNoTDBiR0FWczlJTy1sZGljdC1pSUJRSy04cmhfQ1kzOVV2UDhHMHIwSUh6amNiVHBGNTBW?oc=5",
+      "source": "Federal Reserve Bank of Atlanta",
+      "published_at": "Wed, 02 Sep 2026 07:00:00 GMT",
+      "summary": "Downside Risk to the Stock Market and Consumption Federal Reserve Bank of Atlanta",
+      "guid": "CBMi0AFBVV95cUxOYTBzZEUwUk5XQmpmbTV4WWhEdWp2dGNxaGlJWE03aGFUQk13VFZVTjhUZ2dGOUVOSXFfOWR2X3FERkg3bDVXQmJfa3lIY2dXZ2hoUFgtNE9yWmY3SmprbEZUcmdCRVJfb3otWEpSTEJISkNNQTZBaUgxaUZ0cXF4Mmt5WFBieTQ5UlJjOVJUMFhlU3pZeW9Wc1FCTUNoTDBiR0FWczlJTy1sZGljdC1pSUJRSy04cmhfQ1kzOVV2UDhHMHIwSUh6amNiVHBGNTBW"
     },
     {
-      "title": "Ahead of the non-farm payrolls report and the Federal Reserve's decision, dollar bulls have pulled back: options traders no longer believe the rally is sustainable. - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYmpZakxCWjBwRVMtUDgxd09vdkIxNkhOREZQVGk3ekdFYklwd1I2TndVbnh0M0V1NW9kdmQ0TTdhRThlRWhfaWRvQXc4NkpHdkFVMDZpWnBuMjhyVlR6UVRGV2dnWnVvYzFMTGVfTHQyMURLZHBlZHROc3hObU56alpwYjNjRHJVeU1Za2djNFNyQmZ6OUc1VXJRZE1WZw?oc=5",
-      "source": "Moomoo",
-      "published_at": "Tue, 01 Dec 2026 11:02:42 GMT",
-      "summary": "Ahead of the non-farm payrolls report and the Federal Reserve's decision, dollar bulls have pulled back: options traders no longer believe the rally is sustainable. Moomoo",
-      "guid": "CBMingFBVV95cUxNYmpZakxCWjBwRVMtUDgxd09vdkIxNkhOREZQVGk3ekdFYklwd1I2TndVbnh0M0V1NW9kdmQ0TTdhRThlRWhfaWRvQXc4NkpHdkFVMDZpWnBuMjhyVlR6UVRGV2dnWnVvYzFMTGVfTHQyMURLZHBlZHROc3hObU56alpwYjNjRHJVeU1Za2djNFNyQmZ6OUc1VXJRZE1WZw"
+      "title": "Much of Wall Street rises, but Nvidia’s drop keeps the U.S. stock market in check - Florida Politics",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONVo3LVgtX0lCWURNT1JzbVNPU1hZaHlmVmhOVy1fTlZTQXcxdS0teDdkM0hPanlzNzhnT1FPME5iV1libG8wYkFMc1IwQ0NGNXJRaFN1XzlPV09MRE5VSWx0Yl9lclRQaUUtY2VGN1hOUVBVOVdTXzJzUklUd3h5X0h4aU9ULWxYcW1VeVo1REZ4WkFzU2FWN3BLcnFsanpZWHFhSWZ0V3h2cjJESmVpdElkQ2E4NUV5SDVTRzFwd08?oc=5",
+      "source": "Florida Politics",
+      "published_at": "Wed, 02 Dec 2026 22:41:39 GMT",
+      "summary": "Much of Wall Street rises, but Nvidia’s drop keeps the U.S. stock market in check Florida Politics",
+      "guid": "CBMiwAFBVV95cUxONVo3LVgtX0lCWURNT1JzbVNPU1hZaHlmVmhOVy1fTlZTQXcxdS0teDdkM0hPanlzNzhnT1FPME5iV1libG8wYkFMc1IwQ0NGNXJRaFN1XzlPV09MRE5VSWx0Yl9lclRQaUUtY2VGN1hOUVBVOVdTXzJzUklUd3h5X0h4aU9ULWxYcW1VeVo1REZ4WkFzU2FWN3BLcnFsanpZWHFhSWZ0V3h2cjJESmVpdElkQ2E4NUV5SDVTRzFwd08"
     },
     {
-      "title": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkZrd0FHcEs0MXNIUlVQckg0X0hneFU0cTBiamtxbDd3TmFDN3hFR0VjWFdDT3k3bDRGbUZTUDJhYWRGc1JZQmFQcmFnVnBLaFVPOWp6YnBUME1VYU9kVEhFY1Jia0ZNR0RjUENXWTUtU2ZoMDd1TXY2LVFmaFpOTkh5Ump3QlpZa3pmNVYyVlBza2RLYlJwTjNmRWxoN0tyQzJTY1hsWUszOTNxc3VLTHpNbw?oc=5",
-      "source": "Bloomberg.com",
-      "published_at": "Tue, 01 Dec 2026 20:34:58 GMT",
-      "summary": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount Bloomberg.com",
-      "guid": "CBMiswFBVV95cUxNZkZrd0FHcEs0MXNIUlVQckg0X0hneFU0cTBiamtxbDd3TmFDN3hFR0VjWFdDT3k3bDRGbUZTUDJhYWRGc1JZQmFQcmFnVnBLaFVPOWp6YnBUME1VYU9kVEhFY1Jia0ZNR0RjUENXWTUtU2ZoMDd1TXY2LVFmaFpOTkh5Ump3QlpZa3pmNVYyVlBza2RLYlJwTjNmRWxoN0tyQzJTY1hsWUszOTNxc3VLTHpNbw"
+      "title": "What does stock market volatility imply for the Federal Reserve's interest rate hikes? - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdTgwN0syb2J5NlRTVDMzb3huTHA4Q0VMazR6M2NyTHQyTGs5Q1VqUHpzQTctU0ZYeFRRNV9KZ21lanJjWm1wMEVPNlgyZklRU01GaGR6U1pTRnVQbEM1amZVYjNwT0ptajVnckhYWTlEM05zVE5ibEZaVUoyampoZExPWkRlel8xcGF1Y2lfcm5yWjVzWTI3b2lEdV8yVW1lOS12RlRqSV9QZw?oc=5",
+      "source": "富途牛牛",
+      "published_at": "Mon, 30 Nov 2026 18:32:32 GMT",
+      "summary": "What does stock market volatility imply for the Federal Reserve's interest rate hikes? 富途牛牛",
+      "guid": "CBMiqgFBVV95cUxNdTgwN0syb2J5NlRTVDMzb3huTHA4Q0VMazR6M2NyTHQyTGs5Q1VqUHpzQTctU0ZYeFRRNV9KZ21lanJjWm1wMEVPNlgyZklRU01GaGR6U1pTRnVQbEM1amZVYjNwT0ptajVnckhYWTlEM05zVE5ibEZaVUoyampoZExPWkRlel8xcGF1Y2lfcm5yWjVzWTI3b2lEdV8yVW1lOS12RlRqSV9QZw"
     },
     {
-      "title": "The Fed - Government Bonds’ Safe-Haven Property and Inflationary Pressures - Federal Reserve (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTVNyY3RMRG44SkpzZ0k0ZEV0N3IzRzVadDJZeVgteTRUMjdwcXRKdGY0YVF4SDMwRDNGdnprNENiYnExbUk1X2dMZ2Y0dW0xZmZzdzI5SXlHc1lWeTB4RUhKdjRmbkpLTnJQdGt4VGRTdXctbGZnN2RfdHY4cDdrdEp4eEdFakVhOF9iWFVGRWpjZGxmUV9keUk3a3E4d0s1a0RPSzlUMlpvR2MtbXdKd1k2dnpXai10ekV1RWZxWmVFM25lTE1tSHUwaWlEQQ?oc=5",
-      "source": "Federal Reserve (.gov)",
-      "published_at": "Fri, 16 Oct 2026 07:00:00 GMT",
-      "summary": "The Fed - Government Bonds’ Safe-Haven Property and Inflationary Pressures Federal Reserve (.gov)",
-      "guid": "CBMizgFBVV95cUxQTVNyY3RMRG44SkpzZ0k0ZEV0N3IzRzVadDJZeVgteTRUMjdwcXRKdGY0YVF4SDMwRDNGdnprNENiYnExbUk1X2dMZ2Y0dW0xZmZzdzI5SXlHc1lWeTB4RUhKdjRmbkpLTnJQdGt4VGRTdXctbGZnN2RfdHY4cDdrdEp4eEdFakVhOF9iWFVGRWpjZGxmUV9keUk3a3E4d0s1a0RPSzlUMlpvR2MtbXdKd1k2dnpXai10ekV1RWZxWmVFM25lTE1tSHUwaWlEQQ"
+      "title": "'Real' rates at zero show Fed has room to hike - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZldJNFBYZHJwaU1HWXRabi1WeXgweF9LMkR6NDZ1bTMwRWhKVWFlZ1l4ZFFJcWY1NXhoNUtub0gtVUN3MGI2MFd2RjRfNDByZUQ3b0FsTFItSVpTWU5CQmRuYlVNUzJmTWhva2NHQU8zWktoUXZRZVJ4STZLVGp5N2xRQThKbE1VNHRuMXlMcGR5bVNNNU9hT1NIUTdiU1JWalBJNGhER1lRMlI0LVZfTVFHQ0pKekdIeS15ZTIwY2JveGpBNzRtMkRnVkM0dURwS3dJdW0wRk9DVGpIZHc?oc=5",
+      "source": "Reuters",
+      "published_at": "Wed, 02 Dec 2026 23:30:29 GMT",
+      "summary": "'Real' rates at zero show Fed has room to hike Reuters",
+      "guid": "CBMi3gFBVV95cUxQZldJNFBYZHJwaU1HWXRabi1WeXgweF9LMkR6NDZ1bTMwRWhKVWFlZ1l4ZFFJcWY1NXhoNUtub0gtVUN3MGI2MFd2RjRfNDByZUQ3b0FsTFItSVpTWU5CQmRuYlVNUzJmTWhva2NHQU8zWktoUXZRZVJ4STZLVGp5N2xRQThKbE1VNHRuMXlMcGR5bVNNNU9hT1NIUTdiU1JWalBJNGhER1lRMlI0LVZfTVFHQ0pKekdIeS15ZTIwY2JveGpBNzRtMkRnVkM0dURwS3dJdW0wRk9DVGpIZHc"
+    },
+    {
+      "title": "How U.S. Bank Stock Prices Respond to Geopolitical Risk - Federal Reserve Bank of Boston",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPejd0TzFKV2tpM1VPQXRXYU9nZlFQUkdjQ2VnSWpDWWFYOUZMcEl2ZEdEaHpyaVhockZwNjR4Ump3WHNFalNkTF9LVmd5b0NVYmNsMW1SeTVSMnRZM1lvVnZhWUJYX04xRXF5OXBzMl9LVk5WRFRyRUlndlNRbW1Zc19uWm4xeG1ieXBBMXd1NzRlRHJyckdXNm5jV3NnLWRFWkVPd1hJWjYyMVpUbXVNcEVKWFBlWURSYlRPZVZIREdIZw?oc=5",
+      "source": "Federal Reserve Bank of Boston",
+      "published_at": "Tue, 02 Jun 2026 07:00:00 GMT",
+      "summary": "How U.S. Bank Stock Prices Respond to Geopolitical Risk Federal Reserve Bank of Boston",
+      "guid": "CBMiwgFBVV95cUxPejd0TzFKV2tpM1VPQXRXYU9nZlFQUkdjQ2VnSWpDWWFYOUZMcEl2ZEdEaHpyaVhockZwNjR4Ump3WHNFalNkTF9LVmd5b0NVYmNsMW1SeTVSMnRZM1lvVnZhWUJYX04xRXF5OXBzMl9LVk5WRFRyRUlndlNRbW1Zc19uWm4xeG1ieXBBMXd1NzRlRHJyckdXNm5jV3NnLWRFWkVPd1hJWjYyMVpUbXVNcEVKWFBlWURSYlRPZVZIREdIZw"
     }
   ]
 }
