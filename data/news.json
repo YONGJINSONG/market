@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:59:00Z",
+  "generated_at": "2026-12-04T22:43:16Z",
   "source": {
     "provider": "Google News RSS",
     "endpoint": "https://news.google.com/rss/search?q=stock+market+OR+economy+OR+inflation+OR+federal+reserve&hl=en-US&gl=US&ceid=US%3Aen",
@@ -7,12 +7,52 @@
   },
   "items": [
     {
-      "title": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors. - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMjlmNG41UURabjRqVU1RYXBmbldNTlY0a29SVjZSSHNZUUtHaVhOdmhDOGY2M3lZMFU3UnlONUhoUTNJRV9hLVI5ZXdDOGp6VXJqT1FGTWswOXFTWDNTblZLVVkxX0FtUUJJSXcwV0dUVlJkU1drajliblhMQmhKSVJfZmhrcTlnZXpMaQ?oc=5",
+      "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
+      "source": "Reuters",
+      "published_at": "Fri, 04 Dec 2026 21:19:22 GMT",
+      "summary": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound Reuters",
+      "guid": "CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA"
+    },
+    {
+      "title": "Fed interest rate outlook set to test US stock market's rebound - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXkwTzhNWFJHTk0yYzdfbGxndHFoUVlrQkFhZVlzRXQzcTFINVp4c19DM1VtRVNzOFFOYUktbmN6Rk1Ea0trM3N1eWZqNTRsN2kxcmNkdko1R2E4V1RKRVFfTzJZbTEtc1VNdktfMkx6amUxUGRTTm4yQmZsTEtMWjlwcWJPakoydG1yWklubUNCamoyemFLeGlB?oc=5",
       "source": "Yahoo Finance",
-      "published_at": "Thu, 03 Dec 2026 18:07:02 GMT",
-      "summary": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors. Yahoo Finance",
-      "guid": "CBMijAFBVV95cUxNMjlmNG41UURabjRqVU1RYXBmbldNTlY0a29SVjZSSHNZUUtHaVhOdmhDOGY2M3lZMFU3UnlONUhoUTNJRV9hLVI5ZXdDOGp6VXJqT1FGTWswOXFTWDNTblZLVVkxX0FtUUJJSXcwV0dUVlJkU1drajliblhMQmhKSVJfZmhrcTlnZXpMaQ"
+      "published_at": "Fri, 04 Dec 2026 10:01:49 GMT",
+      "summary": "Fed interest rate outlook set to test US stock market's rebound Yahoo Finance",
+      "guid": "CBMimgFBVV95cUxPdXkwTzhNWFJHTk0yYzdfbGxndHFoUVlrQkFhZVlzRXQzcTFINVp4c19DM1VtRVNzOFFOYUktbmN6Rk1Ea0trM3N1eWZqNTRsN2kxcmNkdko1R2E4V1RKRVFfTzJZbTEtc1VNdktfMkx6amUxUGRTTm4yQmZsTEtMWjlwcWJPakoydG1yWklubUNCamoyemFLeGlB"
+    },
+    {
+      "title": "The Federal Reserve Looks Certain to Hike Interest Rates Next Week, and Here's What It Means for the Stock Market (Hint: It's Not Good News) - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLWlpTGNTbjAtMjNrdFI1Q1JaY1FYdTc3QmRZVzdGekh0ckZQY0lFdFJ2cU13N0tydWh3M2xSTEUwNWlvMjROYTJCc0I4RWNYXzhqdURuZ1ZwOV80RHN5eHFLdmRlMTNxaFhCZTBJTzRPWWp3N3Q4YWl3QkpIRXhtcnpGcFNoSnhvLWRTcTE2QzBDczcwNE9zWFBMMWJsX08zM1Vob01Fc3duaHNYZlFaWkdFLVJ0V19WaWpPbWV4bGp4U1k?oc=5",
+      "source": "The Motley Fool",
+      "published_at": "Fri, 04 Dec 2026 09:27:02 GMT",
+      "summary": "The Federal Reserve Looks Certain to Hike Interest Rates Next Week, and Here's What It Means for the Stock Market (Hint: It's Not Good News) The Motley Fool",
+      "guid": "CBMiwwFBVV95cUxQLWlpTGNTbjAtMjNrdFI1Q1JaY1FYdTc3QmRZVzdGekh0ckZQY0lFdFJ2cU13N0tydWh3M2xSTEUwNWlvMjROYTJCc0I4RWNYXzhqdURuZ1ZwOV80RHN5eHFLdmRlMTNxaFhCZTBJTzRPWWp3N3Q4YWl3QkpIRXhtcnpGcFNoSnhvLWRTcTE2QzBDczcwNE9zWFBMMWJsX08zM1Vob01Fc3duaHNYZlFaWkdFLVJ0V19WaWpPbWV4bGp4U1k"
+    },
+    {
+      "title": "The Buffett indicator is flashing a massive warning - Axios",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TQWo5NW5uOFFnRXowVGF3TmxlRGIyZnN5NFc0Tl90SjZoc2JLbV9iVXpGcHloMGVUQVlQNVptMEhmeDNnWXgxSkQ5VUtwZzh5RlY3VWRYZ0p5alJHcmRRdENydG1jUHg4TXdFbm9nYzc?oc=5",
+      "source": "Axios",
+      "published_at": "Fri, 04 Dec 2026 13:45:30 GMT",
+      "summary": "The Buffett indicator is flashing a massive warning Axios",
+      "guid": "CBMicEFVX3lxTE5TQWo5NW5uOFFnRXowVGF3TmxlRGIyZnN5NFc0Tl90SjZoc2JLbV9iVXpGcHloMGVUQVlQNVptMEhmeDNnWXgxSkQ5VUtwZzh5RlY3VWRYZ0p5alJHcmRRdENydG1jUHg4TXdFbm9nYzc"
+    },
+    {
+      "title": "Opinion: Why has the stock market’s most famous predictor failed? - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdEJ2S2hlXzM3S0RqcjRTMVZ1bGRXUTU3blRMZGg3b3J5RTFFVExHVEx0RjR0dEVVbnUzOUFxQlNmaGhNNndncG5UaG85eFUxWk14bFJYRmFvMkZ2bUVyQU5BYUNlaWx4ZGxhZUZybFZmOF8xQ3FoSE9mdWUxZndvektwaE9jdFVlcUhfU2xjTnJyLVR4MUdnakNMYzdyZw?oc=5",
+      "source": "MarketWatch",
+      "published_at": "Fri, 04 Dec 2026 18:35:00 GMT",
+      "summary": "Opinion: Why has the stock market’s most famous predictor failed? MarketWatch",
+      "guid": "CBMingFBVV95cUxQdEJ2S2hlXzM3S0RqcjRTMVZ1bGRXUTU3blRMZGg3b3J5RTFFVExHVEx0RjR0dEVVbnUzOUFxQlNmaGhNNndncG5UaG85eFUxWk14bFJYRmFvMkZ2bUVyQU5BYUNlaWx4ZGxhZUZybFZmOF8xQ3FoSE9mdWUxZndvektwaE9jdFVlcUhfU2xjTnJyLVR4MUdnakNMYzdyZw"
+    },
+    {
+      "title": "Shockingly Bad Jobs Report Eases Fed Rate-Hike Fears — Slightly - Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeU04UkxJNmJfQlFDWmEtNnV4bm5YTEtOS1JmWWpvV0JvdXBrUTg2T0FSOUtsS0hkczhnbC04bnBHeDE1V3R4TTdvRXNzM3lBX0o5TW03eFNXdUV2clNUT0c1N0N3SGIwTlhMWmlaWmE4WGxQelBmc2ZtSFlRck9JS3lJRQ?oc=5",
+      "source": "Investor's Business Daily",
+      "published_at": "Fri, 04 Dec 2026 14:36:00 GMT",
+      "summary": "Shockingly Bad Jobs Report Eases Fed Rate-Hike Fears — Slightly Investor's Business Daily",
+      "guid": "CBMigwFBVV95cUxOeU04UkxJNmJfQlFDWmEtNnV4bm5YTEtOS1JmWWpvV0JvdXBrUTg2T0FSOUtsS0hkczhnbC04bnBHeDE1V3R4TTdvRXNzM3lBX0o5TW03eFNXdUV2clNUT0c1N0N3SGIwTlhMWmlaWmE4WGxQelBmc2ZtSFlRck9JS3lJRQ"
     },
     {
       "title": "The Fed Shouldn’t Raise Interest Rates? Get a Grip - Bloomberg.com",
@@ -31,22 +71,6 @@
       "guid": "CBMi1AFBVV95cUxNeHBOQ2lWZlFzc1MyMnZsUmpMbzFyd2tHVUVnZFhvcm02bnhWcnBYRVdWQUc3VXE2MG9xV0dhS0JKX19UdlE5S1pDNVBrNEN5WEtzc2V4a0J3V0dsUXhFM05FR0VLOHhQSHhXUjhkVGE2WWs4d0UzM2FfVDE4dWpDTkpGYzhrWF9PUHZ5V0l3YmtBSG5tLTZkM1pkdEFjNVJZbXRxQmRtSG5NczdITUlxQjFWYmtwOWhad1BJTDBhRTZRZGRaa3hYN3loLTk1d0lfdGpXcw"
     },
     {
-      "title": "Fed to raise interest rates this month and again early next year - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA?oc=5",
-      "source": "Reuters",
-      "published_at": "Wed, 02 Dec 2026 13:49:09 GMT",
-      "summary": "Fed to raise interest rates this month and again early next year Reuters",
-      "guid": "CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA"
-    },
-    {
-      "title": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTDlfX0owZ3Q5TnJnMnFHMU9acGNvZjhwNGZlVFZCbS1YV014X25nbTAyeUJYb3NJbE1va0dSZDJWVHpSaUJNR2R5Q2lJdUY5akZKMGpPQnNONTg1VTVXclVGSnY0V2wzUGpDMnl4TEZZSlQ2MlJnSGdVSWNXWnFvbUZzNUVxUFBLbHc2MVAxSFZXWkxmNHI1YWNNcnBucDdvOEZtT3JFcDAwb3hZOHpod0VxMnVYUUV3SVhWZ0NuR01OalVuM0lVSnp1dlBOZw?oc=5",
-      "source": "The Motley Fool",
-      "published_at": "Thu, 03 Dec 2026 17:47:02 GMT",
-      "summary": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors. The Motley Fool",
-      "guid": "CBMizgFBVV95cUxQTDlfX0owZ3Q5TnJnMnFHMU9acGNvZjhwNGZlVFZCbS1YV014X25nbTAyeUJYb3NJbE1va0dSZDJWVHpSaUJNR2R5Q2lJdUY5akZKMGpPQnNONTg1VTVXclVGSnY0V2wzUGpDMnl4TEZZSlQ2MlJnSGdVSWNXWnFvbUZzNUVxUFBLbHc2MVAxSFZXWkxmNHI1YWNNcnBucDdvOEZtT3JFcDAwb3hZOHpod0VxMnVYUUV3SVhWZ0NuR01OalVuM0lVSnp1dlBOZw"
-    },
-    {
       "title": "Downside Risk to the Stock Market and Consumption - Federal Reserve Bank of Atlanta",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYTBzZEUwUk5XQmpmbTV4WWhEdWp2dGNxaGlJWE03aGFUQk13VFZVTjhUZ2dGOUVOSXFfOWR2X3FERkg3bDVXQmJfa3lIY2dXZ2hoUFgtNE9yWmY3SmprbEZUcmdCRVJfb3otWEpSTEJISkNNQTZBaUgxaUZ0cXF4Mmt5WFBieTQ5UlJjOVJUMFhlU3pZeW9Wc1FCTUNoTDBiR0FWczlJTy1sZGljdC1pSUJRSy04cmhfQ1kzOVV2UDhHMHIwSUh6amNiVHBGNTBW?oc=5",
       "source": "Federal Reserve Bank of Atlanta",
@@ -55,36 +79,12 @@
       "guid": "CBMi0AFBVV95cUxOYTBzZEUwUk5XQmpmbTV4WWhEdWp2dGNxaGlJWE03aGFUQk13VFZVTjhUZ2dGOUVOSXFfOWR2X3FERkg3bDVXQmJfa3lIY2dXZ2hoUFgtNE9yWmY3SmprbEZUcmdCRVJfb3otWEpSTEJISkNNQTZBaUgxaUZ0cXF4Mmt5WFBieTQ5UlJjOVJUMFhlU3pZeW9Wc1FCTUNoTDBiR0FWczlJTy1sZGljdC1pSUJRSy04cmhfQ1kzOVV2UDhHMHIwSUh6amNiVHBGNTBW"
     },
     {
-      "title": "Why the Federal Reserve Should Prepare for an AI Bust - The National Interest",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0JRQkRPQ2lvazQ4SUpIZFR5TVZEai1rV2RQNFUxc2ZlMTI0bmpXN0ZzRTJUTnRYRnIyZzNCdkw5NmEzMlpydVhfa1Ffb0cxdXBzZ2dEcjVWMC12WndtSEszWUk3Sm9vYkZTWFQ0VWRRY3h2MkFadDBwZC1NVkdvamJ5dVZ1b0kxTjYw?oc=5",
-      "source": "The National Interest",
-      "published_at": "Thu, 03 Dec 2026 16:02:21 GMT",
-      "summary": "Why the Federal Reserve Should Prepare for an AI Bust The National Interest",
-      "guid": "CBMiiwFBVV95cUxON0JRQkRPQ2lvazQ4SUpIZFR5TVZEai1rV2RQNFUxc2ZlMTI0bmpXN0ZzRTJUTnRYRnIyZzNCdkw5NmEzMlpydVhfa1Ffb0cxdXBzZ2dEcjVWMC12WndtSEszWUk3Sm9vYkZTWFQ0VWRRY3h2MkFadDBwZC1NVkdvamJ5dVZ1b0kxTjYw"
-    },
-    {
-      "title": "What does stock market volatility imply for the Federal Reserve's interest rate hikes? - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdTgwN0syb2J5NlRTVDMzb3huTHA4Q0VMazR6M2NyTHQyTGs5Q1VqUHpzQTctU0ZYeFRRNV9KZ21lanJjWm1wMEVPNlgyZklRU01GaGR6U1pTRnVQbEM1amZVYjNwT0ptajVnckhYWTlEM05zVE5ibEZaVUoyampoZExPWkRlel8xcGF1Y2lfcm5yWjVzWTI3b2lEdV8yVW1lOS12RlRqSV9QZw?oc=5",
-      "source": "富途牛牛",
-      "published_at": "Mon, 30 Nov 2026 18:32:32 GMT",
-      "summary": "What does stock market volatility imply for the Federal Reserve's interest rate hikes? 富途牛牛",
-      "guid": "CBMiqgFBVV95cUxNdTgwN0syb2J5NlRTVDMzb3huTHA4Q0VMazR6M2NyTHQyTGs5Q1VqUHpzQTctU0ZYeFRRNV9KZ21lanJjWm1wMEVPNlgyZklRU01GaGR6U1pTRnVQbEM1amZVYjNwT0ptajVnckhYWTlEM05zVE5ibEZaVUoyampoZExPWkRlel8xcGF1Y2lfcm5yWjVzWTI3b2lEdV8yVW1lOS12RlRqSV9QZw"
-    },
-    {
-      "title": "How U.S. Bank Stock Prices Respond to Geopolitical Risk - Federal Reserve Bank of Boston",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPejd0TzFKV2tpM1VPQXRXYU9nZlFQUkdjQ2VnSWpDWWFYOUZMcEl2ZEdEaHpyaVhockZwNjR4Ump3WHNFalNkTF9LVmd5b0NVYmNsMW1SeTVSMnRZM1lvVnZhWUJYX04xRXF5OXBzMl9LVk5WRFRyRUlndlNRbW1Zc19uWm4xeG1ieXBBMXd1NzRlRHJyckdXNm5jV3NnLWRFWkVPd1hJWjYyMVpUbXVNcEVKWFBlWURSYlRPZVZIREdIZw?oc=5",
-      "source": "Federal Reserve Bank of Boston",
-      "published_at": "Tue, 02 Jun 2026 07:00:00 GMT",
-      "summary": "How U.S. Bank Stock Prices Respond to Geopolitical Risk Federal Reserve Bank of Boston",
-      "guid": "CBMiwgFBVV95cUxPejd0TzFKV2tpM1VPQXRXYU9nZlFQUkdjQ2VnSWpDWWFYOUZMcEl2ZEdEaHpyaVhockZwNjR4Ump3WHNFalNkTF9LVmd5b0NVYmNsMW1SeTVSMnRZM1lvVnZhWUJYX04xRXF5OXBzMl9LVk5WRFRyRUlndlNRbW1Zc19uWm4xeG1ieXBBMXd1NzRlRHJyckdXNm5jV3NnLWRFWkVPd1hJWjYyMVpUbXVNcEVKWFBlWURSYlRPZVZIREdIZw"
-    },
-    {
-      "title": "Tracker: The Federal Reserve’s Balance Sheet Assets - The American Action Forum",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR2NrRDdoQ1MwS0paZFliV01BelV0MS1tQkNMSEdJYmYweWctanpzZU5hMllmVUtjQWR2cXBPSVhFeFluSFlMbi1ZVTg1ZS1TYzRMam81MFlRbWxockRRN2RpeEk2OGhpYWVXUVpsX3lvcUx4QUFERERGQVdkeVRndHJNeExJTU9DLS1GRW9GTW0?oc=5",
-      "source": "The American Action Forum",
-      "published_at": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "summary": "Tracker: The Federal Reserve’s Balance Sheet Assets The American Action Forum",
-      "guid": "CBMikAFBVV95cUxNR2NrRDdoQ1MwS0paZFliV01BelV0MS1tQkNMSEdJYmYweWctanpzZU5hMllmVUtjQWR2cXBPSVhFeFluSFlMbi1ZVTg1ZS1TYzRMam81MFlRbWxockRRN2RpeEk2OGhpYWVXUVpsX3lvcUx4QUFERERGQVdkeVRndHJNeExJTU9DLS1GRW9GTW0"
+      "title": "The Federal Reserve Looks Certain to Hike Interest Rates Next Week, and Here's What It Means for the Stock Market (Hint: It's Not Good News) - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOd3dTRU5HOTdQYUQtTTI4WGNQN0I3Rnptc0ZVanpLU0xjdGJjWWliWjRfQzlfQmNRb2U2dXYyS1lHMm1PYjVDbTNkMkR2SGF3OVkwV3dzaG1LNXZBRlNFdnJwUzFibnhxWC1MNV9QWVlMNVVYVkJfUVNYWkFsVk9iX0pudUhpdnVMU285MXo3UkFHTC04TFhERWl1TExkYkdUZFlZTS1oTE1OU1JsVEx4M1ROLWRTNkQ1SmFaQjdPaEZtVTlSU3RyMVdkekU3MFpuVzNuWXVMalhIQXNyYUp6VUFPakFJSl9qSXBic1RCeE9IcjhXdzdKQ01rc25XT0Z6VGNvMTRTMHI1Wnh6aWhkZkltRkNqXzQyVFItRklXS0dNQTFyT09uQ3laaWhNRmxfTWw4V1liSWpyd2c?oc=5",
+      "source": "The Globe and Mail",
+      "published_at": "Fri, 04 Dec 2026 09:50:58 GMT",
+      "summary": "The Federal Reserve Looks Certain to Hike Interest Rates Next Week, and Here's What It Means for the Stock Market (Hint: It's Not Good News) The Globe and Mail",
+      "guid": "CBMiuwJBVV95cUxOd3dTRU5HOTdQYUQtTTI4WGNQN0I3Rnptc0ZVanpLU0xjdGJjWWliWjRfQzlfQmNRb2U2dXYyS1lHMm1PYjVDbTNkMkR2SGF3OVkwV3dzaG1LNXZBRlNFdnJwUzFibnhxWC1MNV9QWVlMNVVYVkJfUVNYWkFsVk9iX0pudUhpdnVMU285MXo3UkFHTC04TFhERWl1TExkYkdUZFlZTS1oTE1OU1JsVEx4M1ROLWRTNkQ1SmFaQjdPaEZtVTlSU3RyMVdkekU3MFpuVzNuWXVMalhIQXNyYUp6VUFPakFJSl9qSXBic1RCeE9IcjhXdzdKQ01rc25XT0Z6VGNvMTRTMHI1Wnh6aWhkZkltRkNqXzQyVFItRklXS0dNQTFyT09uQ3laaWhNRmxfTWw4V1liSWpyd2c"
     }
   ]
 }
