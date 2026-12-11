@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:34:17Z",
+  "generated_at": "2026-12-11T00:38:28Z",
   "source": {
     "provider": "Google News RSS",
     "endpoint": "https://news.google.com/rss/search?q=stock+market+OR+economy+OR+inflation+OR+federal+reserve&hl=en-US&gl=US&ceid=US%3Aen",
@@ -7,12 +7,36 @@
   },
   "items": [
     {
+      "title": "Trump blames Fed’s ‘INSANE’ rates policy for stock market slide - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUkk0TU42TjlHQ3FGYTRodENfdmlWNjlaSXh3NUloN25yS3RpTDBYR2w5VWp2T2hKOWN6WjdaMy1QMjA3RmFHTlNHdWNqNk8zTHdvNmIxUUJnS0ZtSFV1enE1THE5MUwyUHhJTDVMWS1lcVRKcVNpZVBiUWd6bUFFZ3pIdkdKOUXSAYwBQVVfeXFMTlZPX1BlUWtHQzlsYzV5UGt2ZVoydFMxeDRwcTNFTUtpWGtJbGdleW9qbkdjX2R3ejVpa1hmai01NWJjZWx2NFFvTG1TNmpyOEhIMUxOY2dzRVFBWWRxWGdnQjd2YV9FcE1lX2VFNG4xeGdsSGhmYjJNT3E0OElQWjlFT3BQMGZwbTdaYmg?oc=5",
+      "source": "The Hill",
+      "published_at": "Thu, 10 Dec 2026 20:48:00 GMT",
+      "summary": "Trump blames Fed’s ‘INSANE’ rates policy for stock market slide The Hill",
+      "guid": "CBMihwFBVV95cUxQUkk0TU42TjlHQ3FGYTRodENfdmlWNjlaSXh3NUloN25yS3RpTDBYR2w5VWp2T2hKOWN6WjdaMy1QMjA3RmFHTlNHdWNqNk8zTHdvNmIxUUJnS0ZtSFV1enE1THE5MUwyUHhJTDVMWS1lcVRKcVNpZVBiUWd6bUFFZ3pIdkdKOUXSAYwBQVVfeXFMTlZPX1BlUWtHQzlsYzV5UGt2ZVoydFMxeDRwcTNFTUtpWGtJbGdleW9qbkdjX2R3ejVpa1hmai01NWJjZWx2NFFvTG1TNmpyOEhIMUxOY2dzRVFBWWRxWGdnQjd2YV9FcE1lX2VFNG4xeGdsSGhmYjJNT3E0OElQWjlFT3BQMGZwbTdaYmg"
+    },
+    {
       "title": "The Federal Reserve could be the stock market's next big problem - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRU1nUUVpV0FYa0ZSYVYtZWtzdmViR1RncjZGNERzbE9sYkhzVi10cnJmcGNiSFhBNVpIQlpleG5semhnc2pZV3I1SEtfbU9GbTE0TXVzVFZid25JVGN1M3RGLU91N3dWMVVXNTNWLXZOeEhUV3lTNHRXSmwzSTZjZi1VQ05LWEV5NHhJdnh4Q1owRkhFNDN2N0lDSGFNVTN4TGdqckp2a293NFQzZHFxbXlCRG5pOGRERDJ5Sg?oc=5",
       "source": "Yahoo Finance",
       "published_at": "Tue, 08 Dec 2026 12:56:42 GMT",
       "summary": "The Federal Reserve could be the stock market's next big problem Yahoo Finance",
       "guid": "CBMivAFBVV95cUxPRU1nUUVpV0FYa0ZSYVYtZWtzdmViR1RncjZGNERzbE9sYkhzVi10cnJmcGNiSFhBNVpIQlpleG5semhnc2pZV3I1SEtfbU9GbTE0TXVzVFZid25JVGN1M3RGLU91N3dWMVVXNTNWLXZOeEhUV3lTNHRXSmwzSTZjZi1VQ05LWEV5NHhJdnh4Q1owRkhFNDN2N0lDSGFNVTN4TGdqckp2a293NFQzZHFxbXlCRG5pOGRERDJ5Sg"
+    },
+    {
+      "title": "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZTZvSWQ3QU1GM1R2cXlHaVJPSHZBVlpkTjVYc2RpbGxxUi1ZRUhfTFlpLWM0M2Rmbmg0YXdJRU5MTUhFVWtkZFBlRVVVT3kyZmZnaVZ4NFdhVWVLR3BPY1k1WTBoUm12ZV83UmJfUHM5MllDNjVobEt4d3EwbE0tZG1oNzBoSHc1SHREX3Z3aVp2cGpCcDZ2X2w4ZXQxS1JLcTJ4a3NpSkFFR1dIYkE?oc=5",
+      "source": "USA Today",
+      "published_at": "Thu, 10 Dec 2026 22:16:00 GMT",
+      "summary": "Dow plunges 1,500 points as inflation and rate hikes squeeze AI USA Today",
+      "guid": "CBMirgFBVV95cUxNZTZvSWQ3QU1GM1R2cXlHaVJPSHZBVlpkTjVYc2RpbGxxUi1ZRUhfTFlpLWM0M2Rmbmg0YXdJRU5MTUhFVWtkZFBlRVVVT3kyZmZnaVZ4NFdhVWVLR3BPY1k1WTBoUm12ZV83UmJfUHM5MllDNjVobEt4d3EwbE0tZG1oNzBoSHc1SHREX3Z3aVp2cGpCcDZ2X2w4ZXQxS1JLcTJ4a3NpSkFFR1dIYkE"
+    },
+    {
+      "title": "Wall Street banks secure contentious capital win as Fed finalizes overhaul - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEtaTnB4VFpDR3d1OTZ5emREVWpBc1FPMFlISGRURkwzU0U3RElKZ1F1NU1VNW5sN2stNmRFQUNILVJ1NC1xbGFpTkI0YVE0NTlEV0E5a3hIRXZfaWIzaUFhMlRDLTltaUd6ZWRsN2FXS0hQTk9ab3gxRVpCcnMyMUhlNHdiV1R0TFpHaS11N25ZcXp2eFRaTWVKUmI2WnYzZnZUbFRSS3BRcHFLTTFXeHdxc3pjMm1FQm1J?oc=5",
+      "source": "Reuters",
+      "published_at": "Thu, 10 Dec 2026 18:45:45 GMT",
+      "summary": "Wall Street banks secure contentious capital win as Fed finalizes overhaul Reuters",
+      "guid": "CBMiuwFBVV95cUxQaEtaTnB4VFpDR3d1OTZ5emREVWpBc1FPMFlISGRURkwzU0U3RElKZ1F1NU1VNW5sN2stNmRFQUNILVJ1NC1xbGFpTkI0YVE0NTlEV0E5a3hIRXZfaWIzaUFhMlRDLTltaUd6ZWRsN2FXS0hQTk9ab3gxRVpCcnMyMUhlNHdiV1R0TFpHaS11N25ZcXp2eFRaTWVKUmI2WnYzZnZUbFRSS3BRcHFLTTFXeHdxc3pjMm1FQm1J"
     },
     {
       "title": "US stocks end near flat after rollercoaster sparked by latest Fed rate hike - AFP.com",
@@ -23,6 +47,22 @@
       "guid": "CBMimwFBVV95cUxNR1BKcDktNU5UZExiWmJPM3Axbi1UOFduMjRURG10TXY4MXVSeTdTQ1QtRUVYSkJzTEhmMlBZeFhyLUN5OXROUGF6WUZhMENSOGszY0JjOTl5TzVhNDZrNFJkZDRlZVJfbk1HYlRhNjNaMG5VSGdIcnpNMlN0aEppdVA4SXJtR3FmVTZMZk1DRk45Vmd5dklzSllCcw"
     },
     {
+      "title": "Stocks tank after Fed hikes rates and signals more are on the way - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaGZoLWpabkZKVlU1cmpIN0ZyRlczbG5uQ3lPdjdXNkVpeFZzdGQ3elFudlJEeEVaVmxEQmp2QzhzdlJQY0tNaFdFSjNCY1ZtcTVtTGt4Mk5UZ25vZ0lOVEFNZzdiYmFxeDd3MVR3NmtxTjUzVVhHQVBmTkszWHJCb2JaQXFLS1ptdFdaRV9R?oc=5",
+      "source": "NBC News",
+      "published_at": "Thu, 10 Dec 2026 21:14:36 GMT",
+      "summary": "Stocks tank after Fed hikes rates and signals more are on the way NBC News",
+      "guid": "CBMijgFBVV95cUxOaGZoLWpabkZKVlU1cmpIN0ZyRlczbG5uQ3lPdjdXNkVpeFZzdGQ3elFudlJEeEVaVmxEQmp2QzhzdlJQY0tNaFdFSjNCY1ZtcTVtTGt4Mk5UZ25vZ0lOVEFNZzdiYmFxeDd3MVR3NmtxTjUzVVhHQVBmTkszWHJCb2JaQXFLS1ptdFdaRV9R"
+    },
+    {
+      "title": "Trump blames Fed board for painful stock market losses: ‘INSANE!’ - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORzFmUVJUdWV6UTd5cDJ6ODBERHQxLW13M1A2Sk5LZ1dvSTRfWXpXUXB1LS05VUZ1c2RZU0ZkU1BIb2N2Ync5eW9nLWloLXVseTJhSFlOX0VQNGFOWGhfT1VOWkRaVHRELWhWR1pjM1h3cFo0TW9MQkd1WVB6djZQTHQyRG5yZ2hZczEyWXVxb3NWWmJGU3JxMktLOFdVZjZNc184?oc=5",
+      "source": "New York Post",
+      "published_at": "Thu, 10 Dec 2026 19:54:00 GMT",
+      "summary": "Trump blames Fed board for painful stock market losses: ‘INSANE!’ New York Post",
+      "guid": "CBMiowFBVV95cUxORzFmUVJUdWV6UTd5cDJ6ODBERHQxLW13M1A2Sk5LZ1dvSTRfWXpXUXB1LS05VUZ1c2RZU0ZkU1BIb2N2Ync5eW9nLWloLXVseTJhSFlOX0VQNGFOWGhfT1VOWkRaVHRELWhWR1pjM1h3cFo0TW9MQkd1WVB6djZQTHQyRG5yZ2hZczEyWXVxb3NWWmJGU3JxMktLOFdVZjZNc184"
+    },
+    {
       "title": "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjg3QXlQN2ZhenBrN0JtQXZyaEdMQTVtSmhIUENHR3cwTUFkQjMzVEdYUTZnaDB4VnRmT2dKOUdTMWJwbDlMdzJ1QnhIMkhadkthMlg2OFlkVWtpakNkWVpFREJKZExFYVMxWVV2WC1BWkFRN3V0SWs5ZU0xX2Y5MjI5dU1vOFJ3dUtscVhSMWxVS3RFbHpzNFdncnE4anBkZTY4?oc=5",
       "source": "PBS",
@@ -31,60 +71,20 @@
       "guid": "CBMiowFBVV95cUxOTjg3QXlQN2ZhenBrN0JtQXZyaEdMQTVtSmhIUENHR3cwTUFkQjMzVEdYUTZnaDB4VnRmT2dKOUdTMWJwbDlMdzJ1QnhIMkhadkthMlg2OFlkVWtpakNkWVpFREJKZExFYVMxWVV2WC1BWkFRN3V0SWs5ZU0xX2Y5MjI5dU1vOFJ3dUtscVhSMWxVS3RFbHpzNFdncnE4anBkZTY4"
     },
     {
-      "title": "Here is how the latest rate hike will impact your money - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH?oc=5",
-      "source": "Reuters",
-      "published_at": "Thu, 10 Dec 2026 04:28:47 GMT",
-      "summary": "Here is how the latest rate hike will impact your money Reuters",
-      "guid": "CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH"
+      "title": "Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV2dUbU9GWFFhZFFUX0NPOXVDazF6SWpkZURXLVMwcU95RFV5dkc0aWZaZGlyaWVvTEZMMzAtaHNHa3d0b3BXS3d4WHR5ZnplZHdZUm9qM3c3MEp1T2N5WjB4WWtNcjkzVmgycU1EcnFFRHFFQUhaeUV2NkxIY2R3cVRTdWk2aUl3ajBMbXBfa2tkY0ZaT015M05WSTloTXROZlJQVEg3VmdrZFZIUGfSAbMBQVVfeXFMTXZvM1BiUEV5bmhmdzdDbkY4WGJpa1JlaEpRVHRWZUo4TkFha2hscWJtbXNrek5rdHY1NzZyUHhwT2x4VEktaFpJNVByblFPWnAyUjRVTmxFdnpTT2E2dEMzNEdtb0tna0p5RDFSOHZheFhKOWl5VVZyX3Uzd1lvc2lrNnlIN0piRUpLczlyblRTZEJ6ZThHaUZKSGtDQlNsMkRscHpqdWNUR0VjMThaSS1pVXc?oc=5",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 10 Dec 2026 12:21:44 GMT",
+      "summary": "Why is the US Fed raising interest rates and will it curb inflation? Al Jazeera",
+      "guid": "CBMirgFBVV95cUxQV2dUbU9GWFFhZFFUX0NPOXVDazF6SWpkZURXLVMwcU95RFV5dkc0aWZaZGlyaWVvTEZMMzAtaHNHa3d0b3BXS3d4WHR5ZnplZHdZUm9qM3c3MEp1T2N5WjB4WWtNcjkzVmgycU1EcnFFRHFFQUhaeUV2NkxIY2R3cVRTdWk2aUl3ajBMbXBfa2tkY0ZaT015M05WSTloTXROZlJQVEg3VmdrZFZIUGfSAbMBQVVfeXFMTXZvM1BiUEV5bmhmdzdDbkY4WGJpa1JlaEpRVHRWZUo4TkFha2hscWJtbXNrek5rdHY1NzZyUHhwT2x4VEktaFpJNVByblFPWnAyUjRVTmxFdnpTT2E2dEMzNEdtb0tna0p5RDFSOHZheFhKOWl5VVZyX3Uzd1lvc2lrNnlIN0piRUpLczlyblRTZEJ6ZThHaUZKSGtDQlNsMkRscHpqdWNUR0VjMThaSS1pVXc"
     },
     {
-      "title": "US stocks drift as the countdown ticks toward the Federal Reserve's announcement on interest rates - KXLY.com",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPNmltaGpZcURSUk5wMU9wRDFVVW1uSlVSbUstTG5tdVFfOXgxb3REa0l1VTZIRHUxRC1CZHd3RTdLdlo5NmpCWm5vbGlKNkRlRHZPNlV4WjU1WU5ZOWhFTzJKc2VMTGxfVWRJVU9LXzAzQ1RJZWxYTUFQQXVfU1dXSE5Ga1U2OWdLNE1RRmFXTzFlZ1VNX2E4SnIzYzdneHU5RlVJMWxvS0ZDVkwwU0N3akxteGludGQtX1NwNDhmQU1mWTNPTUFRZWViRE1kSTZ3MDNUT2g5OWJfMjl0OTBrTzVBUWswS1ZxYTZEYktIQnhmV0FWQ3E4Nk5UR1R3Y21NTzk4?oc=5",
-      "source": "KXLY.com",
-      "published_at": "Wed, 09 Dec 2026 15:51:23 GMT",
-      "summary": "US stocks drift as the countdown ticks toward the Federal Reserve's announcement on interest rates KXLY.com",
-      "guid": "CBMigwJBVV95cUxPNmltaGpZcURSUk5wMU9wRDFVVW1uSlVSbUstTG5tdVFfOXgxb3REa0l1VTZIRHUxRC1CZHd3RTdLdlo5NmpCWm5vbGlKNkRlRHZPNlV4WjU1WU5ZOWhFTzJKc2VMTGxfVWRJVU9LXzAzQ1RJZWxYTUFQQXVfU1dXSE5Ga1U2OWdLNE1RRmFXTzFlZ1VNX2E4SnIzYzdneHU5RlVJMWxvS0ZDVkwwU0N3akxteGludGQtX1NwNDhmQU1mWTNPTUFRZWViRE1kSTZ3MDNUT2g5OWJfMjl0OTBrTzVBUWswS1ZxYTZEYktIQnhmV0FWQ3E4Nk5UR1R3Y21NTzk4"
-    },
-    {
-      "title": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5",
-      "source": "Bloomberg",
-      "published_at": "Thu, 10 Dec 2026 06:59:00 GMT",
-      "summary": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap Bloomberg",
-      "guid": "CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3"
-    },
-    {
-      "title": "Wall Street swings sharply on worries about interest rates but ends nearly exactly where it began - AP News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUldzR2tSNlVxNUtCd1paQUxqMlc0Zzk1aHk2a0tqRE1fX0U5bWtXWnpqa1M2Y0V1X21rcF9DbnZHMWIzV2Y3SXVsS1JFbFBnV0c1Nk0zUUREdFpQUEV3cFBpSWtVWXhUaW8wMXVjNEZ5ZUxqc1NmXzVyVENxRThDMGVhTTA1azE2U1RQLTBhTjZKQk0?oc=5",
-      "source": "AP News",
-      "published_at": "Wed, 09 Dec 2026 21:23:00 GMT",
-      "summary": "Wall Street swings sharply on worries about interest rates but ends nearly exactly where it began AP News",
-      "guid": "CBMikwFBVV95cUxPUldzR2tSNlVxNUtCd1paQUxqMlc0Zzk1aHk2a0tqRE1fX0U5bWtXWnpqa1M2Y0V1X21rcF9DbnZHMWIzV2Y3SXVsS1JFbFBnV0c1Nk0zUUREdFpQUEV3cFBpSWtVWXhUaW8wMXVjNEZ5ZUxqc1NmXzVyVENxRThDMGVhTTA1azE2U1RQLTBhTjZKQk0"
-    },
-    {
-      "title": "VIEW Fed unanimously raises rates; Treasury yields pull back - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
-      "source": "Reuters",
-      "published_at": "Wed, 09 Dec 2026 22:21:45 GMT",
-      "summary": "VIEW Fed unanimously raises rates; Treasury yields pull back Reuters",
-      "guid": "CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw"
-    },
-    {
-      "title": "Major U.S. Stock Indexes Fall; Fed’s Warsh Defends Rate Increase - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmJNSkltc05lVDFIUTh3bkEzR0U0ZXpCTFlUcmxqeTdfbl9fQkVEcGo1US1KMm0xclBwQzRZWktSMk54Sk9nNEI1UGZlYldJUHg0SXdiajV4TjY0Ty1zQTdSQTdlMnZhNUs2eGhLQnZvV05IQUFxWWxZek95U0tPUEc3ZDV6ZFg4cEQ2VU42a3RWdjNXdEZjQUExYw?oc=5",
-      "source": "WSJ",
-      "published_at": "Wed, 09 Dec 2026 20:26:00 GMT",
-      "summary": "Major U.S. Stock Indexes Fall; Fed’s Warsh Defends Rate Increase WSJ",
-      "guid": "CBMimwFBVV95cUxNSmJNSkltc05lVDFIUTh3bkEzR0U0ZXpCTFlUcmxqeTdfbl9fQkVEcGo1US1KMm0xclBwQzRZWktSMk54Sk9nNEI1UGZlYldJUHg0SXdiajV4TjY0Ty1zQTdSQTdlMnZhNUs2eGhLQnZvV05IQUFxWWxZek95U0tPUEc3ZDV6ZFg4cEQ2VU42a3RWdjNXdEZjQUExYw"
-    },
-    {
-      "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-      "source": "Reuters",
-      "published_at": "Thu, 10 Dec 2026 05:19:07 GMT",
-      "summary": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high Reuters",
-      "guid": "CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ"
+      "title": "Trump criticizes Fed's interest rate policy, blames it for stock market decline - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQmp3WkEtbldOX2VDS3EwWnB3d21JakMyOW03aUswYktzVEM3ZGNOdFl3amVtdU1ERlNVRWI2OGVlN0dfSEZITjRKMC16cFMtdGl5MU1pemt2MXlJRUtzeWZxRnZINXVZTGZsaDZGdUp1TWg1a2pzS2FJQU5ReWtmc19oQW4xY09qZkVLdW9MazdWVzdLNDJpR0xQaUdoTkhWLU1ia3JZT1hpZ3B0VUNoSS1HNWlvSmVydnc?oc=5",
+      "source": "Anadolu Ajansı",
+      "published_at": "Thu, 10 Dec 2026 20:06:21 GMT",
+      "summary": "Trump criticizes Fed's interest rate policy, blames it for stock market decline Anadolu Ajansı",
+      "guid": "CBMiugFBVV95cUxOQmp3WkEtbldOX2VDS3EwWnB3d21JakMyOW03aUswYktzVEM3ZGNOdFl3amVtdU1ERlNVRWI2OGVlN0dfSEZITjRKMC16cFMtdGl5MU1pemt2MXlJRUtzeWZxRnZINXVZTGZsaDZGdUp1TWg1a2pzS2FJQU5ReWtmc19oQW4xY09qZkVLdW9MazdWVzdLNDJpR0xQaUdoTkhWLU1ia3JZT1hpZ3B0VUNoSS1HNWlvSmVydnc"
     }
   ]
 }
