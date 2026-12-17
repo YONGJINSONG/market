@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:24:48Z",
+  "generated_at": "2026-12-17T10:12:55Z",
   "source": {
     "provider": "Google News RSS",
     "endpoint": "https://news.google.com/rss/search?q=stock+market+OR+economy+OR+inflation+OR+federal+reserve&hl=en-US&gl=US&ceid=US%3Aen",
@@ -23,20 +23,20 @@
       "guid": "CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI"
     },
     {
+      "title": "US stocks rally, powered by tech shares - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+      "source": "Reuters",
+      "published_at": "Thu, 17 Dec 2026 00:14:49 GMT",
+      "summary": "US stocks rally, powered by tech shares Reuters",
+      "guid": "CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA"
+    },
+    {
       "title": "With These 13 Words, Kevin Warsh Just Gave the Stock Market Some Very Tough Love. - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZWxqMXNPY2FTNmp4YXlhMUxWYi0zZHJucE1kU1pGQndUdDJJSEsyVHgtb2N5ckRKSUxfVzBmdEJ4a3hPNElsUnZPQ1dILU9rdHJ2OHpNYkZBVzVsMmwyNEFvWmsyZVJvV2VkVFo5T0w2RGVsQ2pzSjRnbnhFZUZWa0FDWndMZ19pY2NRQ2NVUUFCblhxRm1BTTV3cnlDYUlYTXNhNA?oc=5",
       "source": "Nasdaq",
       "published_at": "Wed, 16 Dec 2026 18:37:00 GMT",
       "summary": "With These 13 Words, Kevin Warsh Just Gave the Stock Market Some Very Tough Love. Nasdaq",
       "guid": "CBMipAFBVV95cUxOZWxqMXNPY2FTNmp4YXlhMUxWYi0zZHJucE1kU1pGQndUdDJJSEsyVHgtb2N5ckRKSUxfVzBmdEJ4a3hPNElsUnZPQ1dILU9rdHJ2OHpNYkZBVzVsMmwyNEFvWmsyZVJvV2VkVFo5T0w2RGVsQ2pzSjRnbnhFZUZWa0FDWndMZ19pY2NRQ2NVUUFCblhxRm1BTTV3cnlDYUlYTXNhNA"
-    },
-    {
-      "title": "10-year Treasury yield rises as investors weigh retail sales data, stock market moves - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HQ1hySlM3c2xEbWhTbU1faTQ4ZVJqdnFZUmNpZWV1M2s5dVFPV0hsTzdqcGxPbFViSmFuWlVtUjA5cVZlbTM2czBLU1U4NV93UXdqZGhfUjV5QzVLTlUyb01yUVltbnJwNWNKWFR4WdIBdEFVX3lxTFAxelNaLUVUNzlXYUs2QVpNTlRCLVRNRHd6QXlWNENrWk10bkJrS2lYem0zWXQ1TGNTOGlQUS0wazUzZ2dlSVBodFJrVjcxZXBpanl3c01JQmdVVXhlVjJvRWJQN0ZLc0JNUjEzbG40NnRXYzhZ?oc=5",
-      "source": "CNBC",
-      "published_at": "Wed, 16 Dec 2026 07:34:44 GMT",
-      "summary": "10-year Treasury yield rises as investors weigh retail sales data, stock market moves CNBC",
-      "guid": "CBMib0FVX3lxTE1HQ1hySlM3c2xEbWhTbU1faTQ4ZVJqdnFZUmNpZWV1M2s5dVFPV0hsTzdqcGxPbFViSmFuWlVtUjA5cVZlbTM2czBLU1U4NV93UXdqZGhfUjV5QzVLTlUyb01yUVltbnJwNWNKWFR4WdIBdEFVX3lxTFAxelNaLUVUNzlXYUs2QVpNTlRCLVRNRHd6QXlWNENrWk10bkJrS2lYem0zWXQ1TGNTOGlQUS0wazUzZ2dlSVBodFJrVjcxZXBpanl3c01JQmdVVXhlVjJvRWJQN0ZLc0JNUjEzbG40NnRXYzhZ"
     },
     {
       "title": "The Dallas Federal Reserve Energy Survey Oil And Gas Outlook Fourth Quarter Results (SPY) - Seeking Alpha",
@@ -47,12 +47,12 @@
       "guid": "CBMiwgFBVV95cUxPcy1HdlQ4ZTVvNmxJVnlma0JWdlRqNXR6QzJYS2xpSkZxd1Jla1pFaXNXaDVsN1Q4RzJ6TllJejNwNm1KSzJHUkpRY1hsMGhIT01Ebnk3a1pTbHhaU3VuakVpYlpFbzZmSnJ1Z3FMUmYxTW1VdGJ3bmk1eFRzdHBhbGZHOWFTWTVuS2VjcFJWcEF4SnVjdXNmc2phVkpaS2Q1NHVhaVQ0N2pKS0tTT0p1aU1iQ283SGt2S0p6ZkRRT3o2QQ"
     },
     {
-      "title": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaGwwa2h2c29pNjVaQlM0ZzJQZGZDR1dIUVpsZ0JCMS1BTktaalEtekxqdG01TUdfWjVJOFg5bHpKamxQSVpFZGJzWGFnTGRVX0tQVDFQN3NXbGxQUkZYS0ZNQU5sTnQ5bGVUVFI4empxQjNacl9pX2g0SEc1S25Bd3p3RVR5UUFzVjhLMHdiOHVxLUVYTW9QeHY4ZFU4d2xXWjZTZlZKOGMtaE1wZDRQMEx3dV83bkcx?oc=5",
-      "source": "Reuters",
-      "published_at": "Wed, 16 Dec 2026 14:49:12 GMT",
-      "summary": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced Reuters",
-      "guid": "CBMiuAFBVV95cUxQaGwwa2h2c29pNjVaQlM0ZzJQZGZDR1dIUVpsZ0JCMS1BTktaalEtekxqdG01TUdfWjVJOFg5bHpKamxQSVpFZGJzWGFnTGRVX0tQVDFQN3NXbGxQUkZYS0ZNQU5sTnQ5bGVUVFI4empxQjNacl9pX2g0SEc1S25Bd3p3RVR5UUFzVjhLMHdiOHVxLUVYTW9QeHY4ZFU4d2xXWjZTZlZKOGMtaE1wZDRQMEx3dV83bkcx"
+      "title": "Downside Risk to the Stock Market and Consumption - Atlanta Federal Reserve Bank",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYTBzZEUwUk5XQmpmbTV4WWhEdWp2dGNxaGlJWE03aGFUQk13VFZVTjhUZ2dGOUVOSXFfOWR2X3FERkg3bDVXQmJfa3lIY2dXZ2hoUFgtNE9yWmY3SmprbEZUcmdCRVJfb3otWEpSTEJISkNNQTZBaUgxaUZ0cXF4Mmt5WFBieTQ5UlJjOVJUMFhlU3pZeW9Wc1FCTUNoTDBiR0FWczlJTy1sZGljdC1pSUJRSy04cmhfQ1kzOVV2UDhHMHIwSUh6amNiVHBGNTBW?oc=5",
+      "source": "Atlanta Federal Reserve Bank",
+      "published_at": "Wed, 02 Sep 2026 07:00:00 GMT",
+      "summary": "Downside Risk to the Stock Market and Consumption Atlanta Federal Reserve Bank",
+      "guid": "CBMi0AFBVV95cUxOYTBzZEUwUk5XQmpmbTV4WWhEdWp2dGNxaGlJWE03aGFUQk13VFZVTjhUZ2dGOUVOSXFfOWR2X3FERkg3bDVXQmJfa3lIY2dXZ2hoUFgtNE9yWmY3SmprbEZUcmdCRVJfb3otWEpSTEJISkNNQTZBaUgxaUZ0cXF4Mmt5WFBieTQ5UlJjOVJUMFhlU3pZeW9Wc1FCTUNoTDBiR0FWczlJTy1sZGljdC1pSUJRSy04cmhfQ1kzOVV2UDhHMHIwSUh6amNiVHBGNTBW"
     },
     {
       "title": "With These 13 Words, Kevin Warsh Just Gave the Stock Market Some Very Tough Love. - The Motley Fool",
@@ -63,12 +63,12 @@
       "guid": "CBMivwFBVV95cUxQRVVqWF9nOUdqdmdJVjB3WlBHNC15YUNHVGo0OTZQQ0ZacFFtaldVOVBVLU53dlhSRzNTUnBVdk1Pc0t1c0liczk0eFFtV2NxcFo3MHVjMm02Q3QxSzl5TUpTN2U4c0FTZUVGUTh4LUtJaWEtQWh1TjctVGlIaDdqSklRYkVqWWpQa2ZSU25tZWNzSE8wRUtBeHFxWFBtTmQxMENOaWktZkpldC1FMHREMnh6ZGtMaTJJeWNYRlBOaw"
     },
     {
-      "title": "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORXRSb2RqR1lKZEo1Wk1ralduRHFHNFN6YUZoemhQN1BVRkw1NnQ0R1RsUHV5ZGNzZGVrZ3lrVUhTWkpoSEdMRENwQmIyVTBtWFUtMEJsaGJTUWNDQWZmR3hXT2owa05ZMHREd1J4VmxObFF6TXEwZWxsZXBuaDdubzE2VHFGOEtRUFNmNEN3bXpTaWFCUU1VRnJUc2pCZnRYT0dmUnhPREJMN05XVUxqRmZLMA?oc=5",
+      "title": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027 - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVU16aGVwdUFfQ2c2amNYOFV5dGUweTVTc2hVak4xZkhxcDREQ3lTZGNOZE8tT19vcE9hTWV4R2NpM3RnQzFHMmg4UG1FQ1VNWHZxTkNYWl9vbThNVXNmdmpiWURaMnNOa2hRekRIajJYY25XLS1JSGtBeFIzMkdiUW9HbHBadVVjSktrRktoV094UzNmXzVKMVNUMWFMWk5mc0VOR2NISWtOSl9zQlE?oc=5",
       "source": "Nasdaq",
-      "published_at": "Wed, 16 Dec 2026 17:20:00 GMT",
-      "summary": "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? Nasdaq",
-      "guid": "CBMiswFBVV95cUxORXRSb2RqR1lKZEo1Wk1ralduRHFHNFN6YUZoemhQN1BVRkw1NnQ0R1RsUHV5ZGNzZGVrZ3lrVUhTWkpoSEdMRENwQmIyVTBtWFUtMEJsaGJTUWNDQWZmR3hXT2owa05ZMHREd1J4VmxObFF6TXEwZWxsZXBuaDdubzE2VHFGOEtRUFNmNEN3bXpTaWFCUU1VRnJUc2pCZnRYT0dmUnhPREJMN05XVUxqRmZLMA"
+      "published_at": "Fri, 11 Dec 2026 18:20:00 GMT",
+      "summary": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027 Nasdaq",
+      "guid": "CBMirgFBVV95cUxQVU16aGVwdUFfQ2c2amNYOFV5dGUweTVTc2hVak4xZkhxcDREQ3lTZGNOZE8tT19vcE9hTWV4R2NpM3RnQzFHMmg4UG1FQ1VNWHZxTkNYWl9vbThNVXNmdmpiWURaMnNOa2hRekRIajJYY25XLS1JSGtBeFIzMkdiUW9HbHBadVVjSktrRktoV094UzNmXzVKMVNUMWFMWk5mc0VOR2NISWtOSl9zQlE"
     },
     {
       "title": "The Federal Reserve could be the stock market's next big problem - Yahoo Finance",
@@ -79,12 +79,12 @@
       "guid": "CBMivAFBVV95cUxPRU1nUUVpV0FYa0ZSYVYtZWtzdmViR1RncjZGNERzbE9sYkhzVi10cnJmcGNiSFhBNVpIQlpleG5semhnc2pZV3I1SEtfbU9GbTE0TXVzVFZid25JVGN1M3RGLU91N3dWMVVXNTNWLXZOeEhUV3lTNHRXSmwzSTZjZi1VQ05LWEV5NHhJdnh4Q1owRkhFNDN2N0lDSGFNVTN4TGdqckp2a293NFQzZHFxbXlCRG5pOGRERDJ5Sg"
     },
     {
-      "title": "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQk9ZRkF3aDNUbXI1OHFPQ3BSei1NNlRfT3BDQzNVeHFDV0ZpZXdBYi1lZExLY0RCVGM5S053NGZtb2lKcmxZMXdrNFEtcmgwb3RFTUsxVXBPVEI0U0pxWGpicWh1c3V2UXVabXVpTlI1VHR1U0JGdW5feGNhbWpfaUxTeWwzWkhCeUhMaHR5OWxsamp0Q3JvZW5RaDNkLUtZd3dVcVpUc0dOWmo4WUkwdk13bUJiY2ZYUGVMa1NWZU1rY2w0eDhid2tJQTA0YXdmYXNVMm5VX0dEb2o1Rk52cQ?oc=5",
+      "title": "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVlVHRjcwbWU2dUFSQUxNQjdtc0RrQVZFTUVPZV9BSm9ienVHclNFeFc2VF93Q1dtV2FLNkhzV25FS2UxbFMxWkZNWmJEbVZta1ZTMW1td09FRVE1b0tCV0ZBSV9rVDgwUTVUY2hqVEtIeU9EMzhSX0puTUlmdXZtcEhwTk5tb1RHMGpTZDhDa1habUlaMGQwN3pBdGsyR2ZBekJVaG5nSnhpLVA4VlZVeXR0ZmFCenFzY2dwNk5pYTRrYlZtZkNz?oc=5",
       "source": "The Motley Fool",
-      "published_at": "Wed, 16 Dec 2026 17:00:02 GMT",
-      "summary": "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? The Motley Fool",
-      "guid": "CBMi4AFBVV95cUxNQk9ZRkF3aDNUbXI1OHFPQ3BSei1NNlRfT3BDQzNVeHFDV0ZpZXdBYi1lZExLY0RCVGM5S053NGZtb2lKcmxZMXdrNFEtcmgwb3RFTUsxVXBPVEI0U0pxWGpicWh1c3V2UXVabXVpTlI1VHR1U0JGdW5feGNhbWpfaUxTeWwzWkhCeUhMaHR5OWxsamp0Q3JvZW5RaDNkLUtZd3dVcVpUc0dOWmo4WUkwdk13bUJiY2ZYUGVMa1NWZU1rY2w0eDhid2tJQTA0YXdmYXNVMm5VX0dEb2o1Rk52cQ"
+      "published_at": "Thu, 17 Dec 2026 09:02:01 GMT",
+      "summary": "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market The Motley Fool",
+      "guid": "CBMixwFBVV95cUxOVlVHRjcwbWU2dUFSQUxNQjdtc0RrQVZFTUVPZV9BSm9ienVHclNFeFc2VF93Q1dtV2FLNkhzV25FS2UxbFMxWkZNWmJEbVZta1ZTMW1td09FRVE1b0tCV0ZBSV9rVDgwUTVUY2hqVEtIeU9EMzhSX0puTUlmdXZtcEhwTk5tb1RHMGpTZDhDa1habUlaMGQwN3pBdGsyR2ZBekJVaG5nSnhpLVA4VlZVeXR0ZmFCenFzY2dwNk5pYTRrYlZtZkNz"
     }
   ]
 }
