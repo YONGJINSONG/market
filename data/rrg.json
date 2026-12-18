@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:52:22Z",
+  "generated_at": "2026-12-18T00:05:15Z",
   "benchmark": "SPY",
   "sectors": [
     {
@@ -23,8 +23,8 @@
           "rsMomentum": 101.74
         },
         {
-          "rsRatio": 103.49,
-          "rsMomentum": 101.85
+          "rsRatio": 103.79,
+          "rsMomentum": 102.14
         }
       ]
     },
@@ -49,8 +49,8 @@
           "rsMomentum": 98.99
         },
         {
-          "rsRatio": 97.58,
-          "rsMomentum": 97.92
+          "rsRatio": 97.25,
+          "rsMomentum": 97.59
         }
       ]
     },
@@ -75,8 +75,8 @@
           "rsMomentum": 99.72
         },
         {
-          "rsRatio": 97.9,
-          "rsMomentum": 98.98
+          "rsRatio": 97.84,
+          "rsMomentum": 98.91
         }
       ]
     },
@@ -101,8 +101,8 @@
           "rsMomentum": 99.78
         },
         {
-          "rsRatio": 96.39,
-          "rsMomentum": 99.84
+          "rsRatio": 96.29,
+          "rsMomentum": 99.74
         }
       ]
     },
@@ -127,8 +127,8 @@
           "rsMomentum": 98.71
         },
         {
-          "rsRatio": 98.61,
-          "rsMomentum": 98.92
+          "rsRatio": 98.41,
+          "rsMomentum": 98.72
         }
       ]
     },
@@ -153,8 +153,8 @@
           "rsMomentum": 98.56
         },
         {
-          "rsRatio": 96.98,
-          "rsMomentum": 97.61
+          "rsRatio": 96.63,
+          "rsMomentum": 97.26
         }
       ]
     },
@@ -179,8 +179,8 @@
           "rsMomentum": 99.54
         },
         {
-          "rsRatio": 98.43,
-          "rsMomentum": 99.21
+          "rsRatio": 98.39,
+          "rsMomentum": 99.17
         }
       ]
     },
@@ -205,8 +205,8 @@
           "rsMomentum": 98.92
         },
         {
-          "rsRatio": 95.79,
-          "rsMomentum": 98.35
+          "rsRatio": 95.77,
+          "rsMomentum": 98.32
         }
       ]
     },
@@ -231,8 +231,8 @@
           "rsMomentum": 99.07
         },
         {
-          "rsRatio": 98.44,
-          "rsMomentum": 98.82
+          "rsRatio": 98.34,
+          "rsMomentum": 98.72
         }
       ]
     },
@@ -257,8 +257,8 @@
           "rsMomentum": 98.9
         },
         {
-          "rsRatio": 99.56,
-          "rsMomentum": 97.45
+          "rsRatio": 99.57,
+          "rsMomentum": 97.47
         }
       ]
     },
@@ -283,11 +283,11 @@
           "rsMomentum": 99.2
         },
         {
-          "rsRatio": 100.15,
-          "rsMomentum": 98.55
+          "rsRatio": 99.98,
+          "rsMomentum": 98.38
         }
       ]
     }
   ],
-  "lastUpdated": "2026-12-17T20:52:22Z"
+  "lastUpdated": "2026-12-18T00:05:15Z"
 }
