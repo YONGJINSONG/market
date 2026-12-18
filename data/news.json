@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:39:35Z",
+  "generated_at": "2026-12-18T23:53:04Z",
   "source": {
     "provider": "Google News RSS",
     "endpoint": "https://news.google.com/rss/search?q=stock+market+OR+economy+OR+inflation+OR+federal+reserve&hl=en-US&gl=US&ceid=US%3Aen",
@@ -47,6 +47,14 @@
       "guid": "CBMioAFBVV95cUxNS0FRQWo0RUhGVWc1SmgyRjlMVzAtUHZrSnJpTXN6Qkg3NUJuWEVkYXBCTXdPTVNfYXJuOXFaU3QtcFpIcVJPU2xsM0djUVdQN2d1d1loN1NuaTRkRWtJeXBDQVQ3OHlmZjhoWnM5WkhDM0FXSE9UVXdLNXJZekhGOE04WHI2amE4dmdSbGlCZlJuSWUxcDM5RWtWRXpiNjNa"
     },
     {
+      "title": "The Federal Reserve could be the stock market's next big problem - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRU1nUUVpV0FYa0ZSYVYtZWtzdmViR1RncjZGNERzbE9sYkhzVi10cnJmcGNiSFhBNVpIQlpleG5semhnc2pZV3I1SEtfbU9GbTE0TXVzVFZid25JVGN1M3RGLU91N3dWMVVXNTNWLXZOeEhUV3lTNHRXSmwzSTZjZi1VQ05LWEV5NHhJdnh4Q1owRkhFNDN2N0lDSGFNVTN4TGdqckp2a293NFQzZHFxbXlCRG5pOGRERDJ5Sg?oc=5",
+      "source": "Yahoo Finance",
+      "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "summary": "The Federal Reserve could be the stock market's next big problem Yahoo Finance",
+      "guid": "CBMivAFBVV95cUxPRU1nUUVpV0FYa0ZSYVYtZWtzdmViR1RncjZGNERzbE9sYkhzVi10cnJmcGNiSFhBNVpIQlpleG5semhnc2pZV3I1SEtfbU9GbTE0TXVzVFZid25JVGN1M3RGLU91N3dWMVVXNTNWLXZOeEhUV3lTNHRXSmwzSTZjZi1VQ05LWEV5NHhJdnh4Q1owRkhFNDN2N0lDSGFNVTN4TGdqckp2a293NFQzZHFxbXlCRG5pOGRERDJ5Sg"
+    },
+    {
       "title": "The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here’s What History Says Happens Next. - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYjJ2NlRhMEQxcUhmODZGMm4xZ216OTFtbDVuZUJYX1pFVU1lcVdjV05BRGFXYXoxbFJGS0RSbUpkVHNRZTFKSElzdWdiT2JnT2dWM1doSjdwN0dDamJkand2Si1scURpQVdiRWNVcE9OeldmMXlEQTk4SXBwMmdwM205SVlJNFZ6U3pWUTFtLUJNbC02bHBWeG5PMS1hVFlSWmpoMVpXdFFxSFcyQnE1UG9YSHRFNUQ1QXdoZWt3?oc=5",
       "source": "Nasdaq",
@@ -63,28 +71,20 @@
       "guid": "CBMi7gFBVV95cUxPd0hGQmM0OWtLelpFX0FUNEFRVml6alYzdzNEb3RFRXNCR2x0N1lheGpLTHFqbmt5X2ZybmtWTlhIbmpZZ1U0LXdoRVN5QWQ3WEJJdXRkX212YjBkanBNUUE0UTJGb1JITXQ1Q3hrNVRkbi04U1FTaHBQanhXMzB3bDh0eFEwdjRkVFJZUzNvN25tU241OE5fTnM5amZZeHpza2Q5a3g1WjBGeTh6SWxnX1VjS0loeVFWd010UzVEc2JNU2wwVWVOMW9SaVd5VjFrWWVZTXZyOTIzNHdkZll2aHl4OXpJWFRSUzRrSXh3"
     },
     {
-      "title": "The Federal Reserve could be the stock market's next big problem - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRU1nUUVpV0FYa0ZSYVYtZWtzdmViR1RncjZGNERzbE9sYkhzVi10cnJmcGNiSFhBNVpIQlpleG5semhnc2pZV3I1SEtfbU9GbTE0TXVzVFZid25JVGN1M3RGLU91N3dWMVVXNTNWLXZOeEhUV3lTNHRXSmwzSTZjZi1VQ05LWEV5NHhJdnh4Q1owRkhFNDN2N0lDSGFNVTN4TGdqckp2a293NFQzZHFxbXlCRG5pOGRERDJ5Sg?oc=5",
+      "title": "Should You Sell Your Stocks in December Now That the Federal Reserve Is Hiking Rates? History Says There's a Clear Answer. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRGc3VTVpa1FCNk5tTlUxREl5ei02eW55bjd3d2FtVVZEakJldFN4UmdJUWt4dTk1QkQ3blY3aHVneUVKLUlKLWtPcHBZa3hBSjZydEt6MjlDY1BaYTBSZmtPMThvUjlJQUVWQXRNSFZwelJrYVg1X0xUTjc2YmkwTGViSENPOVJjV29SR1NTaDQ1WGxHMjJhMjlvRDdZUQ?oc=5",
       "source": "Yahoo Finance",
-      "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "summary": "The Federal Reserve could be the stock market's next big problem Yahoo Finance",
-      "guid": "CBMivAFBVV95cUxPRU1nUUVpV0FYa0ZSYVYtZWtzdmViR1RncjZGNERzbE9sYkhzVi10cnJmcGNiSFhBNVpIQlpleG5semhnc2pZV3I1SEtfbU9GbTE0TXVzVFZid25JVGN1M3RGLU91N3dWMVVXNTNWLXZOeEhUV3lTNHRXSmwzSTZjZi1VQ05LWEV5NHhJdnh4Q1owRkhFNDN2N0lDSGFNVTN4TGdqckp2a293NFQzZHFxbXlCRG5pOGRERDJ5Sg"
+      "published_at": "Tue, 15 Dec 2026 20:05:02 GMT",
+      "summary": "Should You Sell Your Stocks in December Now That the Federal Reserve Is Hiking Rates? History Says There's a Clear Answer. Yahoo Finance",
+      "guid": "CBMingFBVV95cUxNRGc3VTVpa1FCNk5tTlUxREl5ei02eW55bjd3d2FtVVZEakJldFN4UmdJUWt4dTk1QkQ3blY3aHVneUVKLUlKLWtPcHBZa3hBSjZydEt6MjlDY1BaYTBSZmtPMThvUjlJQUVWQXRNSFZwelJrYVg1X0xUTjc2YmkwTGViSENPOVJjV29SR1NTaDQ1WGxHMjJhMjlvRDdZUQ"
     },
     {
-      "title": "Should You Sell Your Stocks in December Now That the Federal Reserve Is Hiking Rates? History Says There's a Clear Answer. - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYTJjMUFRRVBNZzBPWHJ5TzBLNHRVSDJna0FpUnNnNXN0c25LZmx1Y3YyS2tWUVdPTmlKZFhPcVZTS3FuUlhjTmh5LWRQYUszX3BkR0JENVZUaG93cWF2M2poVlBFUm8tdFNza2xxdXhmLWNKemE3NXZTeXhnc2tRdWRPU0djNXVvd1lsQjZnY1RLSTlOYXV4Szk0WGJoakhGRzlYbi1TSnVtTlBBZHE1RmlBZUNENnB0NkpfNDlR?oc=5",
+      "title": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027 - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVU16aGVwdUFfQ2c2amNYOFV5dGUweTVTc2hVak4xZkhxcDREQ3lTZGNOZE8tT19vcE9hTWV4R2NpM3RnQzFHMmg4UG1FQ1VNWHZxTkNYWl9vbThNVXNmdmpiWURaMnNOa2hRekRIajJYY25XLS1JSGtBeFIzMkdiUW9HbHBadVVjSktrRktoV094UzNmXzVKMVNUMWFMWk5mc0VOR2NISWtOSl9zQlE?oc=5",
       "source": "Nasdaq",
-      "published_at": "Tue, 15 Dec 2026 20:05:00 GMT",
-      "summary": "Should You Sell Your Stocks in December Now That the Federal Reserve Is Hiking Rates? History Says There's a Clear Answer. Nasdaq",
-      "guid": "CBMivgFBVV95cUxQYTJjMUFRRVBNZzBPWHJ5TzBLNHRVSDJna0FpUnNnNXN0c25LZmx1Y3YyS2tWUVdPTmlKZFhPcVZTS3FuUlhjTmh5LWRQYUszX3BkR0JENVZUaG93cWF2M2poVlBFUm8tdFNza2xxdXhmLWNKemE3NXZTeXhnc2tRdWRPU0djNXVvd1lsQjZnY1RLSTlOYXV4Szk0WGJoakhGRzlYbi1TSnVtTlBBZHE1RmlBZUNENnB0NkpfNDlR"
-    },
-    {
-      "title": "With These 13 Words, Kevin Warsh Just Gave the Stock Market Some Very Tough Love. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVVqWF9nOUdqdmdJVjB3WlBHNC15YUNHVGo0OTZQQ0ZacFFtaldVOVBVLU53dlhSRzNTUnBVdk1Pc0t1c0liczk0eFFtV2NxcFo3MHVjMm02Q3QxSzl5TUpTN2U4c0FTZUVGUTh4LUtJaWEtQWh1TjctVGlIaDdqSklRYkVqWWpQa2ZSU25tZWNzSE8wRUtBeHFxWFBtTmQxMENOaWktZkpldC1FMHREMnh6ZGtMaTJJeWNYRlBOaw?oc=5",
-      "source": "The Motley Fool",
-      "published_at": "Wed, 16 Dec 2026 18:17:02 GMT",
-      "summary": "With These 13 Words, Kevin Warsh Just Gave the Stock Market Some Very Tough Love. The Motley Fool",
-      "guid": "CBMivwFBVV95cUxQRVVqWF9nOUdqdmdJVjB3WlBHNC15YUNHVGo0OTZQQ0ZacFFtaldVOVBVLU53dlhSRzNTUnBVdk1Pc0t1c0liczk0eFFtV2NxcFo3MHVjMm02Q3QxSzl5TUpTN2U4c0FTZUVGUTh4LUtJaWEtQWh1TjctVGlIaDdqSklRYkVqWWpQa2ZSU25tZWNzSE8wRUtBeHFxWFBtTmQxMENOaWktZkpldC1FMHREMnh6ZGtMaTJJeWNYRlBOaw"
+      "published_at": "Fri, 11 Dec 2026 18:20:00 GMT",
+      "summary": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027 Nasdaq",
+      "guid": "CBMirgFBVV95cUxQVU16aGVwdUFfQ2c2amNYOFV5dGUweTVTc2hVak4xZkhxcDREQ3lTZGNOZE8tT19vcE9hTWV4R2NpM3RnQzFHMmg4UG1FQ1VNWHZxTkNYWl9vbThNVXNmdmpiWURaMnNOa2hRekRIajJYY25XLS1JSGtBeFIzMkdiUW9HbHBadVVjSktrRktoV094UzNmXzVKMVNUMWFMWk5mc0VOR2NISWtOSl9zQlE"
     }
   ]
 }
