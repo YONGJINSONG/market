@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:48:08Z",
+  "generated_at": "2026-12-19T14:46:57Z",
   "source": {
     "provider": "Yahoo Finance",
     "endpoint": "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"
@@ -39,9 +39,9 @@
       "symbol": "DJI",
       "quote_symbol": "^DJI",
       "name": "Dow Jones Industrial Average",
-      "price": 49574.6,
-      "change": 600.8109374999985,
-      "change_percent": 1.226801007235213,
+      "price": 49574.63,
+      "change": 600.8409374999974,
+      "change_percent": 1.2268622644925604,
       "up": true,
       "currency": "USD",
       "market_state": null,
@@ -54,9 +54,9 @@
       "symbol": "BTC",
       "quote_symbol": "BTC-USD",
       "name": "Bitcoin",
-      "price": 47133.72,
-      "change": 1430.8918750000012,
-      "change_percent": 3.130860679095012,
+      "price": 47361.77,
+      "change": 1658.9418749999968,
+      "change_percent": 3.629845116942633,
       "up": true,
       "currency": "USD",
       "market_state": null,
