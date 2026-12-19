@@ -1,25 +1,9 @@
 {
-  "generated_at": "2026-12-19T14:53:20Z",
+  "generated_at": "2026-12-19T19:03:17Z",
   "sourceUrl": "https://eindex.krx.co.kr/contents/GLB/05/0502/0502030101/GLB0502030101T2.jsp?upmidCd=0202&idxCd=1300&idxId=O2901P",
-  "fromdate": "20251219",
-  "todate": "20261219",
+  "fromdate": "20251220",
+  "todate": "20261220",
   "output": [
-    {
-      "trd_dd": "2025/12/19",
-      "clsprc_idx": "27.27",
-      "fluc_tp_cd": "2",
-      "cmpprevdd_idx": "0.59",
-      "fluc_rt": "-2.12",
-      "div_yd": "0.00",
-      "wt_per": "0.00",
-      "wt_stkprc_netasst_rto": "0.00",
-      "opnprc_idx": "27.47",
-      "hgprc_idx": "27.89",
-      "lwprc_idx": "27.22",
-      "acc_trdvol": "0",
-      "acc_trdval": "0",
-      "mktcap": "0"
-    },
     {
       "trd_dd": "2025/12/22",
       "clsprc_idx": "27.19",
