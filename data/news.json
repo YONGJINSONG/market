@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:58:35Z",
+  "generated_at": "2026-12-20T10:34:36Z",
   "source": {
     "provider": "Google News RSS",
     "endpoint": "https://news.google.com/rss/search?q=stock+market+OR+economy+OR+inflation+OR+federal+reserve&hl=en-US&gl=US&ceid=US%3Aen",
@@ -18,7 +18,7 @@
       "title": "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5",
       "source": "CBS News",
-      "published_at": "Fri, 11 Dec 2026 18:17:28 GMT",
+      "published_at": "Fri, 11 Dec 2026 08:00:00 GMT",
       "summary": "Trump blames the Federal Reserve for stocks slumping. Is he right? CBS News",
       "guid": "CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI"
     },
@@ -55,6 +55,14 @@
       "guid": "CBMimwFBVV95cUxNR1BKcDktNU5UZExiWmJPM3Axbi1UOFduMjRURG10TXY4MXVSeTdTQ1QtRUVYSkJzTEhmMlBZeFhyLUN5OXROUGF6WUZhMENSOGszY0JjOTl5TzVhNDZrNFJkZDRlZVJfbk1HYlRhNjNaMG5VSGdIcnpNMlN0aEppdVA4SXJtR3FmVTZMZk1DRk45Vmd5dklzSllCcw"
     },
     {
+      "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027 - Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFlMUGR2OVk2MlFvOFI1SGxzTTRELWJ6UlZNSnlnOWl3VFVwZ0VuZVp6cmlnNWUteVJhX2YxaHJVNGdFeXRsYURGdF9vUjNFemdONWRmSVFYa2xlUFk1RU5uUDlodEZlZDJBSmNpaHhmNElxNkl6cGVWSDd4dDdTZVM1eEFXbUxDb1dHa1F1bXJMQ05D?oc=5",
+      "source": "Morningstar",
+      "published_at": "Fri, 18 Dec 2026 19:19:24 GMT",
+      "summary": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027 Morningstar",
+      "guid": "CBMilAFBVV95cUxORFlMUGR2OVk2MlFvOFI1SGxzTTRELWJ6UlZNSnlnOWl3VFVwZ0VuZVp6cmlnNWUteVJhX2YxaHJVNGdFeXRsYURGdF9vUjNFemdONWRmSVFYa2xlUFk1RU5uUDlodEZlZDJBSmNpaHhmNElxNkl6cGVWSDd4dDdTZVM1eEFXbUxDb1dHa1F1bXJMQ05D"
+    },
+    {
       "title": "The Federal Reserve could be the stock market's next big problem - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRU1nUUVpV0FYa0ZSYVYtZWtzdmViR1RncjZGNERzbE9sYkhzVi10cnJmcGNiSFhBNVpIQlpleG5semhnc2pZV3I1SEtfbU9GbTE0TXVzVFZid25JVGN1M3RGLU91N3dWMVVXNTNWLXZOeEhUV3lTNHRXSmwzSTZjZi1VQ05LWEV5NHhJdnh4Q1owRkhFNDN2N0lDSGFNVTN4TGdqckp2a293NFQzZHFxbXlCRG5pOGRERDJ5Sg?oc=5",
       "source": "Yahoo Finance",
@@ -63,12 +71,12 @@
       "guid": "CBMivAFBVV95cUxPRU1nUUVpV0FYa0ZSYVYtZWtzdmViR1RncjZGNERzbE9sYkhzVi10cnJmcGNiSFhBNVpIQlpleG5semhnc2pZV3I1SEtfbU9GbTE0TXVzVFZid25JVGN1M3RGLU91N3dWMVVXNTNWLXZOeEhUV3lTNHRXSmwzSTZjZi1VQ05LWEV5NHhJdnh4Q1owRkhFNDN2N0lDSGFNVTN4TGdqckp2a293NFQzZHFxbXlCRG5pOGRERDJ5Sg"
     },
     {
-      "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
+      "title": "Stock Market Investors Just Got Bad News About President Trump's Economy Ahead of 2027 - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS0FRQWo0RUhGVWc1SmgyRjlMVzAtUHZrSnJpTXN6Qkg3NUJuWEVkYXBCTXdPTVNfYXJuOXFaU3QtcFpIcVJPU2xsM0djUVdQN2d1d1loN1NuaTRkRWtJeXBDQVQ3OHlmZjhoWnM5WkhDM0FXSE9UVXdLNXJZekhGOE04WHI2amE4dmdSbGlCZlJuSWUxcDM5RWtWRXpiNjNa?oc=5",
       "source": "The Motley Fool",
-      "published_at": "Sat, 19 Dec 2026 17:46:01 GMT",
-      "summary": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027. The Motley Fool",
-      "guid": "CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk"
+      "published_at": "Fri, 18 Dec 2026 09:46:01 GMT",
+      "summary": "Stock Market Investors Just Got Bad News About President Trump's Economy Ahead of 2027 The Motley Fool",
+      "guid": "CBMioAFBVV95cUxNS0FRQWo0RUhGVWc1SmgyRjlMVzAtUHZrSnJpTXN6Qkg3NUJuWEVkYXBCTXdPTVNfYXJuOXFaU3QtcFpIcVJPU2xsM0djUVdQN2d1d1loN1NuaTRkRWtJeXBDQVQ3OHlmZjhoWnM5WkhDM0FXSE9UVXdLNXJZekhGOE04WHI2amE4dmdSbGlCZlJuSWUxcDM5RWtWRXpiNjNa"
     },
     {
       "title": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
@@ -77,14 +85,6 @@
       "published_at": "Wed, 16 Dec 2026 14:49:12 GMT",
       "summary": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced Reuters",
       "guid": "CBMiuAFBVV95cUxQaGwwa2h2c29pNjVaQlM0ZzJQZGZDR1dIUVpsZ0JCMS1BTktaalEtekxqdG01TUdfWjVJOFg5bHpKamxQSVpFZGJzWGFnTGRVX0tQVDFQN3NXbGxQUkZYS0ZNQU5sTnQ5bGVUVFI4empxQjNacl9pX2g0SEc1S25Bd3p3RVR5UUFzVjhLMHdiOHVxLUVYTW9QeHY4ZFU4d2xXWjZTZlZKOGMtaE1wZDRQMEx3dV83bkcx"
-    },
-    {
-      "title": "The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here’s What History Says Happens Next. - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYjJ2NlRhMEQxcUhmODZGMm4xZ216OTFtbDVuZUJYX1pFVU1lcVdjV05BRGFXYXoxbFJGS0RSbUpkVHNRZTFKSElzdWdiT2JnT2dWM1doSjdwN0dDamJkand2Si1scURpQVdiRWNVcE9OeldmMXlEQTk4SXBwMmdwM205SVlJNFZ6U3pWUTFtLUJNbC02bHBWeG5PMS1hVFlSWmpoMVpXdFFxSFcyQnE1UG9YSHRFNUQ1QXdoZWt3?oc=5",
-      "source": "Nasdaq",
-      "published_at": "Tue, 15 Dec 2026 09:55:00 GMT",
-      "summary": "The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here’s What History Says Happens Next. Nasdaq",
-      "guid": "CBMivgFBVV95cUxNYjJ2NlRhMEQxcUhmODZGMm4xZ216OTFtbDVuZUJYX1pFVU1lcVdjV05BRGFXYXoxbFJGS0RSbUpkVHNRZTFKSElzdWdiT2JnT2dWM1doSjdwN0dDamJkand2Si1scURpQVdiRWNVcE9OeldmMXlEQTk4SXBwMmdwM205SVlJNFZ6U3pWUTFtLUJNbC02bHBWeG5PMS1hVFlSWmpoMVpXdFFxSFcyQnE1UG9YSHRFNUQ1QXdoZWt3"
     }
   ]
 }
