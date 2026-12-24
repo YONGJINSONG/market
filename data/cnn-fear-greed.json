@@ -3,15 +3,15 @@
     "score": 59,
     "rating": "Greed"
   },
-  "generated_at": "2026-12-24T16:46:03Z",
+  "generated_at": "2026-12-24T21:36:32Z",
   "source": {
     "provider": "Yahoo Finance fallback",
     "fallback_for": "CNN Fear & Greed"
   },
   "components": {
-    "momentum": 39.07,
-    "breadth": 27.67,
-    "safe_haven": 80.89,
-    "volatility": 87.17
+    "momentum": 39.96,
+    "breadth": 26.95,
+    "safe_haven": 82.04,
+    "volatility": 87.74
   }
 }
