@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:37:48Z",
+  "generated_at": "2026-12-24T09:25:37Z",
   "benchmark": "SPY",
   "sectors": [
     {
@@ -241,10 +241,6 @@
       "symbol": "XLRE",
       "trail": [
         {
-          "rsRatio": 102.16,
-          "rsMomentum": 98.9
-        },
-        {
           "rsRatio": 99.57,
           "rsMomentum": 97.47
         },
@@ -259,6 +255,10 @@
         {
           "rsRatio": 98.55,
           "rsMomentum": 101.09
+        },
+        {
+          "rsRatio": 98.7,
+          "rsMomentum": 100.15
         }
       ]
     },
@@ -266,10 +266,6 @@
       "name": "Communication Services",
       "symbol": "XLC",
       "trail": [
-        {
-          "rsRatio": 101.62,
-          "rsMomentum": 99.2
-        },
         {
           "rsRatio": 99.98,
           "rsMomentum": 98.38
@@ -285,9 +281,13 @@
         {
           "rsRatio": 101.97,
           "rsMomentum": 100.92
+        },
+        {
+          "rsRatio": 101.18,
+          "rsMomentum": 99.22
         }
       ]
     }
   ],
-  "lastUpdated": "2026-12-24T02:37:48Z"
+  "lastUpdated": "2026-12-24T09:25:37Z"
 }
