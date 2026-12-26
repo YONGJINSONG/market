@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:23:41Z",
+  "generated_at": "2026-12-26T22:10:52Z",
   "source": {
     "provider": "Yahoo Finance",
     "endpoint": "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"
@@ -54,9 +54,9 @@
       "symbol": "BTC",
       "quote_symbol": "BTC-USD",
       "name": "Bitcoin",
-      "price": 49599.43,
-      "change": -256.6989062499997,
-      "change_percent": -0.5148793375689057,
+      "price": 49282.68,
+      "change": -573.4489062499997,
+      "change_percent": -1.1502074445617694,
       "up": false,
       "currency": "USD",
       "market_state": null,
@@ -84,9 +84,9 @@
       "symbol": "DXY",
       "quote_symbol": "DX-Y.NYB",
       "name": "US Dollar Index",
-      "price": 106.064,
-      "change": -0.3060027465820383,
-      "change_percent": -0.2876776710357573,
+      "price": 106.124,
+      "change": -0.24600274658203602,
+      "change_percent": -0.23127079085267843,
       "up": false,
       "currency": "USD",
       "market_state": null,
