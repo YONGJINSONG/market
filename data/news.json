@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:41:27Z",
+  "generated_at": "2026-12-26T13:42:36Z",
   "source": {
     "provider": "Google News RSS",
     "endpoint": "https://news.google.com/rss/search?q=stock+market+OR+economy+OR+inflation+OR+federal+reserve&hl=en-US&gl=US&ceid=US%3Aen",
@@ -7,20 +7,36 @@
   },
   "items": [
     {
-      "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
-      "source": "Reuters",
-      "published_at": "Wed, 23 Dec 2026 10:51:00 GMT",
-      "summary": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution Reuters",
-      "guid": "CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE"
+      "title": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0s1TDVnazBsR2lWRFZ6bm51Y3cyUkdwYmJmaGdLUnJzYXBZMHdvRmZLM1hiYnc1LWhGc2lDcGx4d0RWaVoyQ2plSjQ4RXhOdVBWR0E2SFpoYll5YjVvME5ucF9TMFlJdngzQ0lJVkhiYVR0aFkxX3U5STUtZkFBUnotNTZZbGlnQ2FxVVZlOFVmY1B0U2dzLVlRNHZLeTda?oc=5",
+      "source": "The Motley Fool",
+      "published_at": "Sat, 26 Dec 2026 09:12:02 GMT",
+      "summary": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027. The Motley Fool",
+      "guid": "CBMioAFBVV95cUxOR0s1TDVnazBsR2lWRFZ6bm51Y3cyUkdwYmJmaGdLUnJzYXBZMHdvRmZLM1hiYnc1LWhGc2lDcGx4d0RWaVoyQ2plSjQ4RXhOdVBWR0E2SFpoYll5YjVvME5ucF9TMFlJdngzQ0lJVkhiYVR0aFkxX3U5STUtZkFBUnotNTZZbGlnQ2FxVVZlOFVmY1B0U2dzLVlRNHZLeTda"
     },
     {
-      "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNREljX28yQmFUMDB1Nm9ydzZ6QmF5enVTcExKeS1mWjM5ZTRETmlSX3RZUDNkRlBmSEFVN3ZxR2llbHZ1SkZnRExvX2lXQms4Wi1pSkFVSW5xWkpZVnZvV1BLQ29VUW1wUEl5MG1mX2xMcWNVUHctdS05eGxRWVE0R05RNXQ1TDl2LU9PZ3BqZmlWR3ZzVU5zTXBtcGRHZ3pucnl4Z3EwSXRjb3RHLXBrS2NfV0tvaG94ZW9ZWUpn?oc=5",
-      "source": "The Motley Fool",
-      "published_at": "Tue, 15 Dec 2026 08:00:00 GMT",
-      "summary": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? The Motley Fool",
-      "guid": "CBMivgFBVV95cUxNREljX28yQmFUMDB1Nm9ydzZ6QmF5enVTcExKeS1mWjM5ZTRETmlSX3RZUDNkRlBmSEFVN3ZxR2llbHZ1SkZnRExvX2lXQms4Wi1pSkFVSW5xWkpZVnZvV1BLQ29VUW1wUEl5MG1mX2xMcWNVUHctdS05eGxRWVE0R05RNXQ1TDl2LU9PZ3BqZmlWR3ZzVU5zTXBtcGRHZ3pucnl4Z3EwSXRjb3RHLXBrS2NfV0tvaG94ZW9ZWUpn"
+      "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT0doMWNBZ2ZRQTFhM2F5U0pXSWoycVplc2hROXZkTGtGbkZPTEN4clJacG5yaS1IVjlEWENqU3RQMXVMZ1ljbWtLa0N2dTBScXdNenpia1pMbmdVSk45RUlrS0N0SEJIc2VSYnJUM2lsNUxhaXNYY2FBOWRMTFhUVHUwcWtiMEo4ekhPOW84VXpUc1FnR3c0MlppbmJNYldWRTZmUHF4N0g?oc=5",
+      "source": "The Independent",
+      "published_at": "Sat, 26 Dec 2026 09:00:00 GMT",
+      "summary": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight The Independent",
+      "guid": "CBMiqAFBVV95cUxNT0doMWNBZ2ZRQTFhM2F5U0pXSWoycVplc2hROXZkTGtGbkZPTEN4clJacG5yaS1IVjlEWENqU3RQMXVMZ1ljbWtLa0N2dTBScXdNenpia1pMbmdVSk45RUlrS0N0SEJIc2VSYnJUM2lsNUxhaXNYY2FBOWRMTFhUVHUwcWtiMEo4ekhPOW84VXpUc1FnR3c0MlppbmJNYldWRTZmUHF4N0g"
+    },
+    {
+      "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - Richmond Register",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOcTNhU1dkN3lmU2R3Vk9QazZuTTVxVi1lVy1LRTI2SWk2T2NvVWRtcnJqVURPRTNpNHRYUTJqQTRXVi01YVZ4SVBWako3SkNDOXVNSlBtZUhlTVNuSjh5U0pNakU5TWI1UTVrSkUzdTZDczdXMmMwVUZEYXI4NVcxbXJkbjV2RTdYQ1FiZnFRamdMSUxlTWwzdkZBcVJXTUhKUjRlX19RXzRxTFJaM3lJeTNjQnJCLWd4SkF6M1RJUjRnVVVNODVGOU9rUzR6WS1Xd0hyYU5fS3kyMU45eG9nV082ZUhESHdlUExkVVZIVnQ4M0E1OWFLSHczRXRBbDA2c0s3M1o5WXRNRVdpZkFMZlhvS1A1TzNYbF9Z?oc=5",
+      "source": "Richmond Register",
+      "published_at": "Sat, 26 Dec 2026 09:00:08 GMT",
+      "summary": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight Richmond Register",
+      "guid": "CBMimwJBVV95cUxOcTNhU1dkN3lmU2R3Vk9QazZuTTVxVi1lVy1LRTI2SWk2T2NvVWRtcnJqVURPRTNpNHRYUTJqQTRXVi01YVZ4SVBWako3SkNDOXVNSlBtZUhlTVNuSjh5U0pNakU5TWI1UTVrSkUzdTZDczdXMmMwVUZEYXI4NVcxbXJkbjV2RTdYQ1FiZnFRamdMSUxlTWwzdkZBcVJXTUhKUjRlX19RXzRxTFJaM3lJeTNjQnJCLWd4SkF6M1RJUjRnVVVNODVGOU9rUzR6WS1Xd0hyYU5fS3kyMU45eG9nV082ZUhESHdlUExkVVZIVnQ4M0E1OWFLSHczRXRBbDA2c0s3M1o5WXRNRVdpZkFMZlhvS1A1TzNYbF9Z"
+    },
+    {
+      "title": "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5",
+      "source": "CBS News",
+      "published_at": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "summary": "Trump blames the Federal Reserve for stocks slumping. Is he right? CBS News",
+      "guid": "CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI"
     },
     {
       "title": "The Federal Reserve could be the stock market's next big problem - Yahoo Finance",
@@ -31,12 +47,12 @@
       "guid": "CBMivAFBVV95cUxPRU1nUUVpV0FYa0ZSYVYtZWtzdmViR1RncjZGNERzbE9sYkhzVi10cnJmcGNiSFhBNVpIQlpleG5semhnc2pZV3I1SEtfbU9GbTE0TXVzVFZid25JVGN1M3RGLU91N3dWMVVXNTNWLXZOeEhUV3lTNHRXSmwzSTZjZi1VQ05LWEV5NHhJdnh4Q1owRkhFNDN2N0lDSGFNVTN4TGdqckp2a293NFQzZHFxbXlCRG5pOGRERDJ5Sg"
     },
     {
-      "title": "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5",
-      "source": "CBS News",
-      "published_at": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "summary": "Trump blames the Federal Reserve for stocks slumping. Is he right? CBS News",
-      "guid": "CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI"
+      "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - Henry Herald",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPVkV1bGp2c1ZlUDM1MktTSnFydmdjamx2Y0pxY1VHMGlqTWtpVjlZNnZpTkxNVmZpNW5IcVloNjllU1JMaGlqdkotdHJoTVllNjhwYkdHT1V5WEtIc09fNC1KMzVUaks1MkNsTlBGM3FGVGNHdHRxTjIxWVhnaEJuSFJHa1lBN3pROVE1MTdtb1NWcDFJTDRLZnEwQ05fRzJCLVJPU3F3SjYwZ1JLdFpXZHQtLXpmTXF0MWdSNWVSbTNqV2p4NENoRHQtV1ZKemhxajJYSVlSdWhPdlMzZ0dhN0hMVFZ0T3FYVFFwNVR6Rk9ZbTdJVUtIeUE3QXl4TG1RMk5XWUJGand4aEwxcFlGbGNzSktfM0gydVMzaQ?oc=5",
+      "source": "Henry Herald",
+      "published_at": "Sat, 26 Dec 2026 09:00:08 GMT",
+      "summary": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight Henry Herald",
+      "guid": "CBMinAJBVV95cUxPVkV1bGp2c1ZlUDM1MktTSnFydmdjamx2Y0pxY1VHMGlqTWtpVjlZNnZpTkxNVmZpNW5IcVloNjllU1JMaGlqdkotdHJoTVllNjhwYkdHT1V5WEtIc09fNC1KMzVUaks1MkNsTlBGM3FGVGNHdHRxTjIxWVhnaEJuSFJHa1lBN3pROVE1MTdtb1NWcDFJTDRLZnEwQ05fRzJCLVJPU3F3SjYwZ1JLdFpXZHQtLXpmTXF0MWdSNWVSbTNqV2p4NENoRHQtV1ZKemhxajJYSVlSdWhPdlMzZ0dhN0hMVFZ0T3FYVFFwNVR6Rk9ZbTdJVUtIeUE3QXl4TG1RMk5XWUJGand4aEwxcFlGbGNzSktfM0gydVMzaQ"
     },
     {
       "title": "Downside Risk to the Stock Market and Consumption - Federal Reserve Bank of Atlanta",
@@ -55,36 +71,20 @@
       "guid": "CBMipAFBVV95cUxPQWRtS0w4NEQyOF8zX29xdkEzdFZ4R25TYkJJU0VpbEdqWTdqcVN5Qm9kckx0czMzX2lwUU9uZHF1MktqWUhfRFBYQkQ4ZGJwWXp3NFU0NkpkRzV4MWladDZWbW9rdFZ0b1RDWk5uYmJBWDNjMV85aElfSUoyWnFuaEM1eU9oQlFqTEgyb0NvZkk3bmhpVWxxc01PMkhsVmJFU3N6SA"
     },
     {
-      "title": "Trump blames Fed’s ‘INSANE’ rates policy for stock market slide - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUkk0TU42TjlHQ3FGYTRodENfdmlWNjlaSXh3NUloN25yS3RpTDBYR2w5VWp2T2hKOWN6WjdaMy1QMjA3RmFHTlNHdWNqNk8zTHdvNmIxUUJnS0ZtSFV1enE1THE5MUwyUHhJTDVMWS1lcVRKcVNpZVBiUWd6bUFFZ3pIdkdKOUXSAYwBQVVfeXFMTlZPX1BlUWtHQzlsYzV5UGt2ZVoydFMxeDRwcTNFTUtpWGtJbGdleW9qbkdjX2R3ejVpa1hmai01NWJjZWx2NFFvTG1TNmpyOEhIMUxOY2dzRVFBWWRxWGdnQjd2YV9FcE1lX2VFNG4xeGdsSGhmYjJNT3E0OElQWjlFT3BQMGZwbTdaYmg?oc=5",
-      "source": "The Hill",
-      "published_at": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "summary": "Trump blames Fed’s ‘INSANE’ rates policy for stock market slide The Hill",
-      "guid": "CBMihwFBVV95cUxQUkk0TU42TjlHQ3FGYTRodENfdmlWNjlaSXh3NUloN25yS3RpTDBYR2w5VWp2T2hKOWN6WjdaMy1QMjA3RmFHTlNHdWNqNk8zTHdvNmIxUUJnS0ZtSFV1enE1THE5MUwyUHhJTDVMWS1lcVRKcVNpZVBiUWd6bUFFZ3pIdkdKOUXSAYwBQVVfeXFMTlZPX1BlUWtHQzlsYzV5UGt2ZVoydFMxeDRwcTNFTUtpWGtJbGdleW9qbkdjX2R3ejVpa1hmai01NWJjZWx2NFFvTG1TNmpyOEhIMUxOY2dzRVFBWWRxWGdnQjd2YV9FcE1lX2VFNG4xeGdsSGhmYjJNT3E0OElQWjlFT3BQMGZwbTdaYmg"
+      "title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaUZoWHdMV2JrSWZRYVZJSGpjZ1VrMFFYeG1wWVF6QlpIMzZUYXh6dlBpREp2bm55TXdYLWRFclZabmk0bDdrTFBqVmg4ZDZINXAyOVp1cDZmRzZnTEh4am1ZdG9fZS1SeEtEeVd3MlZOaWhkUGcwdEs1SGVhMDZUWUZVT1pER0hvRXlYRkJha1BFd3A0QW5oazhxeVRZelhzWWc?oc=5",
+      "source": "The Motley Fool",
+      "published_at": "Sat, 26 Dec 2026 09:48:02 GMT",
+      "summary": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy The Motley Fool",
+      "guid": "CBMiogFBVV95cUxPaUZoWHdMV2JrSWZRYVZJSGpjZ1VrMFFYeG1wWVF6QlpIMzZUYXh6dlBpREp2bm55TXdYLWRFclZabmk0bDdrTFBqVmg4ZDZINXAyOVp1cDZmRzZnTEh4am1ZdG9fZS1SeEtEeVd3MlZOaWhkUGcwdEs1SGVhMDZUWUZVT1pER0hvRXlYRkJha1BFd3A0QW5oazhxeVRZelhzWWc"
     },
     {
-      "title": "The Fed - Government Bonds’ Safe-Haven Property and Inflationary Pressures - Federal Reserve (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTVNyY3RMRG44SkpzZ0k0ZEV0N3IzRzVadDJZeVgteTRUMjdwcXRKdGY0YVF4SDMwRDNGdnprNENiYnExbUk1X2dMZ2Y0dW0xZmZzdzI5SXlHc1lWeTB4RUhKdjRmbkpLTnJQdGt4VGRTdXctbGZnN2RfdHY4cDdrdEp4eEdFakVhOF9iWFVGRWpjZGxmUV9keUk3a3E4d0s1a0RPSzlUMlpvR2MtbXdKd1k2dnpXai10ekV1RWZxWmVFM25lTE1tSHUwaWlEQQ?oc=5",
-      "source": "Federal Reserve (.gov)",
-      "published_at": "Fri, 16 Oct 2026 07:00:00 GMT",
-      "summary": "The Fed - Government Bonds’ Safe-Haven Property and Inflationary Pressures Federal Reserve (.gov)",
-      "guid": "CBMizgFBVV95cUxQTVNyY3RMRG44SkpzZ0k0ZEV0N3IzRzVadDJZeVgteTRUMjdwcXRKdGY0YVF4SDMwRDNGdnprNENiYnExbUk1X2dMZ2Y0dW0xZmZzdzI5SXlHc1lWeTB4RUhKdjRmbkpLTnJQdGt4VGRTdXctbGZnN2RfdHY4cDdrdEp4eEdFakVhOF9iWFVGRWpjZGxmUV9keUk3a3E4d0s1a0RPSzlUMlpvR2MtbXdKd1k2dnpXai10ekV1RWZxWmVFM25lTE1tSHUwaWlEQQ"
-    },
-    {
-      "title": "Stocks Under the Trump Administration: What Drove Markets in 2026? - U.S. Bank",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcUowVHR1VXAzd0Zfamw1MkVSejFsRGo1bkdGdHhjNVBZVFdwU3VpcE5neGJOeWl6RmdQVkFsYlcxNEVTRGg3WHNYSGR1d1BpTjV4T2NqdWdER3ZtQ0RVbU40WTcyRXRaTEM5bFZteVlYNE5EYkM1M1BaR0lYTGlUeFlTeDhVMzRaWFFqZEZhcGc3RFJoZy1qZy1mTGViQQ?oc=5",
-      "source": "U.S. Bank",
-      "published_at": "Tue, 15 Dec 2026 08:00:00 GMT",
-      "summary": "Stocks Under the Trump Administration: What Drove Markets in 2026? U.S. Bank",
-      "guid": "CBMingFBVV95cUxPcUowVHR1VXAzd0Zfamw1MkVSejFsRGo1bkdGdHhjNVBZVFdwU3VpcE5neGJOeWl6RmdQVkFsYlcxNEVTRGg3WHNYSGR1d1BpTjV4T2NqdWdER3ZtQ0RVbU40WTcyRXRaTEM5bFZteVlYNE5EYkM1M1BaR0lYTGlUeFlTeDhVMzRaWFFqZEZhcGc3RFJoZy1qZy1mTGViQQ"
-    },
-    {
-      "title": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027 - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVU16aGVwdUFfQ2c2amNYOFV5dGUweTVTc2hVak4xZkhxcDREQ3lTZGNOZE8tT19vcE9hTWV4R2NpM3RnQzFHMmg4UG1FQ1VNWHZxTkNYWl9vbThNVXNmdmpiWURaMnNOa2hRekRIajJYY25XLS1JSGtBeFIzMkdiUW9HbHBadVVjSktrRktoV094UzNmXzVKMVNUMWFMWk5mc0VOR2NISWtOSl9zQlE?oc=5",
-      "source": "Nasdaq",
-      "published_at": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "summary": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027 Nasdaq",
-      "guid": "CBMirgFBVV95cUxQVU16aGVwdUFfQ2c2amNYOFV5dGUweTVTc2hVak4xZkhxcDREQ3lTZGNOZE8tT19vcE9hTWV4R2NpM3RnQzFHMmg4UG1FQ1VNWHZxTkNYWl9vbThNVXNmdmpiWURaMnNOa2hRekRIajJYY25XLS1JSGtBeFIzMkdiUW9HbHBadVVjSktrRktoV094UzNmXzVKMVNUMWFMWk5mc0VOR2NISWtOSl9zQlE"
+      "title": "Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRHhHeXJJc1ZRYnNIakVCZjRSRjFEV0hhOEF1b3dpYlZhQjB2cU9ZS1hZTWpnOFBvbWVtVUpXU3VSNS1WZTE0UFJLZTZQYUZvUzBUVklUMWpYdGhnamF2ejlJbTVxWU0zNlB4Qm5CMFpSd0hENm9yZmxJTWxwai1TaWRoOUZ5TFBraXV6MmtmSU1CWXUtLVBWZ3Q1bnU5dHdYOEE?oc=5",
+      "source": "Yahoo Finance",
+      "published_at": "Sat, 26 Dec 2026 09:23:01 GMT",
+      "summary": "Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash Yahoo Finance",
+      "guid": "CBMiogFBVV95cUxPRHhHeXJJc1ZRYnNIakVCZjRSRjFEV0hhOEF1b3dpYlZhQjB2cU9ZS1hZTWpnOFBvbWVtVUpXU3VSNS1WZTE0UFJLZTZQYUZvUzBUVklUMWpYdGhnamF2ejlJbTVxWU0zNlB4Qm5CMFpSd0hENm9yZmxJTWxwai1TaWRoOUZ5TFBraXV6MmtmSU1CWXUtLVBWZ3Q1bnU5dHdYOEE"
     }
   ]
 }
