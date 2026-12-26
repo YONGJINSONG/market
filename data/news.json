@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-26T00:43:40Z",
+  "generated_at": "2026-12-26T06:41:27Z",
   "source": {
     "provider": "Google News RSS",
     "endpoint": "https://news.google.com/rss/search?q=stock+market+OR+economy+OR+inflation+OR+federal+reserve&hl=en-US&gl=US&ceid=US%3Aen",
     "query": "stock market OR economy OR inflation OR federal reserve"
   },
   "items": [
+    {
+      "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
+      "source": "Reuters",
+      "published_at": "Wed, 23 Dec 2026 10:51:00 GMT",
+      "summary": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution Reuters",
+      "guid": "CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE"
+    },
     {
       "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNREljX28yQmFUMDB1Nm9ydzZ6QmF5enVTcExKeS1mWjM5ZTRETmlSX3RZUDNkRlBmSEFVN3ZxR2llbHZ1SkZnRExvX2lXQms4Wi1pSkFVSW5xWkpZVnZvV1BLQ29VUW1wUEl5MG1mX2xMcWNVUHctdS05eGxRWVE0R05RNXQ1TDl2LU9PZ3BqZmlWR3ZzVU5zTXBtcGRHZ3pucnl4Z3EwSXRjb3RHLXBrS2NfV0tvaG94ZW9ZWUpn?oc=5",
@@ -45,14 +53,6 @@
       "published_at": "Mon, 21 Dec 2026 05:05:19 GMT",
       "summary": "CAPITAL IDEAS: How might the Federal Reserve’s latest rate hike affect you? The Berkshire Edge",
       "guid": "CBMipAFBVV95cUxPQWRtS0w4NEQyOF8zX29xdkEzdFZ4R25TYkJJU0VpbEdqWTdqcVN5Qm9kckx0czMzX2lwUU9uZHF1MktqWUhfRFBYQkQ4ZGJwWXp3NFU0NkpkRzV4MWladDZWbW9rdFZ0b1RDWk5uYmJBWDNjMV85aElfSUoyWnFuaEM1eU9oQlFqTEgyb0NvZkk3bmhpVWxxc01PMkhsVmJFU3N6SA"
-    },
-    {
-      "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
-      "source": "Reuters",
-      "published_at": "Wed, 23 Dec 2026 22:00:38 GMT",
-      "summary": "Sticky US inflation keeps Fed on track for 2027 rate hikes Reuters",
-      "guid": "CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5"
     },
     {
       "title": "Trump blames Fed’s ‘INSANE’ rates policy for stock market slide - The Hill",
