@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:42:36Z",
+  "generated_at": "2026-12-26T18:23:41Z",
   "source": {
     "provider": "Yahoo Finance",
     "endpoint": "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"
@@ -54,9 +54,9 @@
       "symbol": "BTC",
       "quote_symbol": "BTC-USD",
       "name": "Bitcoin",
-      "price": 49295.59,
-      "change": -560.5389062500035,
-      "change_percent": -1.1243129351339067,
+      "price": 49599.43,
+      "change": -256.6989062499997,
+      "change_percent": -0.5148793375689057,
       "up": false,
       "currency": "USD",
       "market_state": null,
