@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:17:29Z",
+  "generated_at": "2026-12-31T16:34:43Z",
   "source": {
     "provider": "Google News RSS",
     "endpoint": "https://news.google.com/rss/search?q=stock+market+OR+economy+OR+inflation+OR+federal+reserve&hl=en-US&gl=US&ceid=US%3Aen",
@@ -7,28 +7,28 @@
   },
   "items": [
     {
-      "title": "Stocks drop as AI uncertainty mounts - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+      "title": "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed - Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVpuOGR6V3BsUmlOOUFVaVpjMGFtd0V6aE1lbVFRN213WVBRUFpjUDYzdUkyeDMzcEFmczdqLUE5QU1VUnVlZDZKeHF6MGM4R05DVEhwZnk2aGZpck9BNzltZzJXcWYxcGF4SlU2NWF1Nkg5NWE0X3ZnTVlEX0lSNWZEMXBPUTVGcWQySll0Sk45UzRVVjB5clJ0bw?oc=5",
+      "source": "Investor's Business Daily",
+      "published_at": "Thu, 31 Dec 2026 13:00:00 GMT",
+      "summary": "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed Investor's Business Daily",
+      "guid": "CBMimwFBVV95cUxNVVpuOGR6V3BsUmlOOUFVaVpjMGFtd0V6aE1lbVFRN213WVBRUFpjUDYzdUkyeDMzcEFmczdqLUE5QU1VUnVlZDZKeHF6MGM4R05DVEhwZnk2aGZpck9BNzltZzJXcWYxcGF4SlU2NWF1Nkg5NWE0X3ZnTVlEX0lSNWZEMXBPUTVGcWQySll0Sk45UzRVVjB5clJ0bw"
+    },
+    {
+      "title": "Fed could hike rates again in January before giving the stock market a break - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWV9yQVJfeDlKVFdKdU8weXZwcTA4S1hkMmR5a0ZyazBBLXhmUU5ocmtpR1UxRGlYd0tXRkhYVlZyd05iNmoybjNjTE50SDJ4MW85LXNqRks0SkU2Y25sT0RGdnoyMTVFXzIzZ2lCRldEc1pDWnlwcVMwbnNjRlJMREdyTzdmdm9DVDk2VGoyX29vYmxyTXpQS3I0SzQ0Sk93aDVwVkN2bERkV1NScER6Sm9ONUdqQmFfdk1fWV96S3VBY19jdmgzUzdST0t0QQ?oc=5",
+      "source": "Yahoo Finance",
+      "published_at": "Thu, 31 Dec 2026 15:38:12 GMT",
+      "summary": "Fed could hike rates again in January before giving the stock market a break Yahoo Finance",
+      "guid": "CBMizgFBVV95cUxPWV9yQVJfeDlKVFdKdU8weXZwcTA4S1hkMmR5a0ZyazBBLXhmUU5ocmtpR1UxRGlYd0tXRkhYVlZyd05iNmoybjNjTE50SDJ4MW85LXNqRks0SkU2Y25sT0RGdnoyMTVFXzIzZ2lCRldEc1pDWnlwcVMwbnNjRlJMREdyTzdmdm9DVDk2VGoyX29vYmxyTXpQS3I0SzQ0Sk93aDVwVkN2bERkV1NScER6Sm9ONUdqQmFfdk1fWV96S3VBY19jdmgzUzdST0t0QQ"
+    },
+    {
+      "title": "World shares stay down after hawkish Fed minutes, oil drops - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
       "source": "Reuters",
-      "published_at": "Thu, 31 Dec 2026 00:03:00 GMT",
-      "summary": "Stocks drop as AI uncertainty mounts Reuters",
-      "guid": "CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ"
-    },
-    {
-      "title": "The Fed Hiked Rates Again, and History Says Stocks Often Wobble. Here's What the Smartest Investors Are Doing Right Now. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbVdXcXpLWFpqSU5WMmZRc1FkNmJaUWg0MEk2N3c1eWhBRUQ3NFJRaFZjbWx3SUR6elh6ZnlFZVowM1FwSnZqdkV2cVpsNklVOVhlTEVmaDJKdFhqTi1uMkN2TkdYblh5Uy0xYnJjeHhsTDdiRWFmRm5melFXM28xM0ozaGlUSk9GbDYzTHE5YnNvbTBqTUJ2Z0M4Y2kzZldTRGhLMWZuSGozTGlBVmgzSzdQWC1RS0Jqd3huNFlEdXVEYmFfbkZkTGdFV3Q5RlhFX0FVb3VRUlcyaTlnT1RXMFFmemd3U3FFa1Jxek5mejc?oc=5",
-      "source": "The Motley Fool",
-      "published_at": "Wed, 30 Dec 2026 22:45:02 GMT",
-      "summary": "The Fed Hiked Rates Again, and History Says Stocks Often Wobble. Here's What the Smartest Investors Are Doing Right Now. The Motley Fool",
-      "guid": "CBMi8AFBVV95cUxNbVdXcXpLWFpqSU5WMmZRc1FkNmJaUWg0MEk2N3c1eWhBRUQ3NFJRaFZjbWx3SUR6elh6ZnlFZVowM1FwSnZqdkV2cVpsNklVOVhlTEVmaDJKdFhqTi1uMkN2TkdYblh5Uy0xYnJjeHhsTDdiRWFmRm5melFXM28xM0ozaGlUSk9GbDYzTHE5YnNvbTBqTUJ2Z0M4Y2kzZldTRGhLMWZuSGozTGlBVmgzSzdQWC1RS0Jqd3huNFlEdXVEYmFfbkZkTGdFV3Q5RlhFX0FVb3VRUlcyaTlnT1RXMFFmemd3U3FFa1Jxek5mejc"
-    },
-    {
-      "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
-      "source": "Bloomberg.com",
-      "published_at": "Thu, 31 Dec 2026 07:58:10 GMT",
-      "summary": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap Bloomberg.com",
-      "guid": "CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE"
+      "published_at": "Wed, 30 Dec 2026 22:04:56 GMT",
+      "summary": "World shares stay down after hawkish Fed minutes, oil drops Reuters",
+      "guid": "CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA"
     },
     {
       "title": "Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027 - Nasdaq",
@@ -39,6 +39,14 @@
       "guid": "CBMimwFBVV95cUxOb0hiSzVhOWNoUTIxU2xFekN1VFYybHBZTnVFQ2Q3dEpLSkFBZDA1dHM2SUs0LTgzaXZJdy02c0NQU2VZbHZ1YklDTWhKNzNaeUhpUXd2REVKbExIV2NwVTl5RE12aEcyaERQODkzdjUyRUw5ZXkxdUxuNFRwS3pEVW04Tm1TY01QU29udUJyMTZBNU1rQW9LZGxfZw"
     },
     {
+      "title": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0s1TDVnazBsR2lWRFZ6bm51Y3cyUkdwYmJmaGdLUnJzYXBZMHdvRmZLM1hiYnc1LWhGc2lDcGx4d0RWaVoyQ2plSjQ4RXhOdVBWR0E2SFpoYll5YjVvME5ucF9TMFlJdngzQ0lJVkhiYVR0aFkxX3U5STUtZkFBUnotNTZZbGlnQ2FxVVZlOFVmY1B0U2dzLVlRNHZLeTda?oc=5",
+      "source": "The Motley Fool",
+      "published_at": "Sat, 26 Dec 2026 09:12:02 GMT",
+      "summary": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027. The Motley Fool",
+      "guid": "CBMioAFBVV95cUxOR0s1TDVnazBsR2lWRFZ6bm51Y3cyUkdwYmJmaGdLUnJzYXBZMHdvRmZLM1hiYnc1LWhGc2lDcGx4d0RWaVoyQ2plSjQ4RXhOdVBWR0E2SFpoYll5YjVvME5ucF9TMFlJdngzQ0lJVkhiYVR0aFkxX3U5STUtZkFBUnotNTZZbGlnQ2FxVVZlOFVmY1B0U2dzLVlRNHZLeTda"
+    },
+    {
       "title": "Stocks wobble as investors eye US rates - AFP.com",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tU0p3VWxjQ05vNFF2YXJPRWd5NXZZQ3hiVnNtZ0dBYldORmwtU3Q0Sm5GU1BDdnRqbkJWXzJ3T29qUkQ3cERVUTRMXzFwcTh2RnhHUzJKSno4S3VRMmFlREZVcFkwT1Zfd19n?oc=5",
       "source": "AFP.com",
@@ -47,12 +55,20 @@
       "guid": "CBMia0FVX3lxTE8tU0p3VWxjQ05vNFF2YXJPRWd5NXZZQ3hiVnNtZ0dBYldORmwtU3Q0Sm5GU1BDdnRqbkJWXzJ3T29qUkQ3cERVUTRMXzFwcTh2RnhHUzJKSno4S3VRMmFlREZVcFkwT1Zfd19n"
     },
     {
-      "title": "US stock market today: Dow Jones and S&P 500 declined as Fed signals more rate hikes in 2027 - Beinsure",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU0hfcXpmYkt4TjNBTXNycFlMQjJZamJ5bHFydWpvOW9MMHUzTlp0Yk4wdGtCNHFyQTFCZlhWUWItQ29XeTFUNW9DSy1oSUxRYlNUb09VdGVxb1h5Y1FTRzJkc0ZJV1JxcGhYVXVaem0tLWx1ZnBJWkJQeDBNNXRoTmN0QjRkY2FRMjlRa0pLRloyWTVmLTZjbmpGdnRiNlE?oc=5",
-      "source": "Beinsure",
-      "published_at": "Wed, 30 Dec 2026 21:23:57 GMT",
-      "summary": "US stock market today: Dow Jones and S&P 500 declined as Fed signals more rate hikes in 2027 Beinsure",
-      "guid": "CBMinwFBVV95cUxNU0hfcXpmYkt4TjNBTXNycFlMQjJZamJ5bHFydWpvOW9MMHUzTlp0Yk4wdGtCNHFyQTFCZlhWUWItQ29XeTFUNW9DSy1oSUxRYlNUb09VdGVxb1h5Y1FTRzJkc0ZJV1JxcGhYVXVaem0tLWx1ZnBJWkJQeDBNNXRoTmN0QjRkY2FRMjlRa0pLRloyWTVmLTZjbmpGdnRiNlE"
+      "title": "Is the stock market open on New Year's Eve, and is the day a federal holiday? - NBC 5 Chicago",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYmtDUGliZVljSUhON21XMkUtWjVDY2l4YjkwMlpRc1lta3NHYVh1NzBJN0dSYkxnTjJKTHk3Q1FzZ3pJaHNUdVdDM2VWTWhNMHhxeW53T3dnWFFpUHhjbUNObXpkQTd6a3BjUDVwenZCd0J5YzJ1cDlCMDVJbVJsZ1ozZmdHc2c1N3A1VlJMT2MwSzFHck1JaHNmaTVLRkZnVklmQk5oMl9JRDRqTkxVSC1fY2xWNHFJWExrY1p30gHGAUFVX3lxTE85S2JnbG1MN1pBUFFFSDczcXg0S1VONFJjTGtGR29aWkx5T3JJTFNlMGctUUJjZlJjQ2lISng4R3Q2eDc4dDBaVFFEUElHZ2FJOGpNbkl0eERoekJSYmRBWmx0aDlFdWo4RzNuQVZSSWZzN1pkTHViUGZ5QWF4RXdhWVFQNE9LbC1wV0JUUFNZakU3TUxOZUlfU2ZRWkY5dlY4S0t2XzdaWlgwZVh0UmR4d3FNU3FQM3lwcVFVRGF5bVJsdnp1dw?oc=5",
+      "source": "NBC 5 Chicago",
+      "published_at": "Wed, 30 Dec 2026 19:06:51 GMT",
+      "summary": "Is the stock market open on New Year's Eve, and is the day a federal holiday? NBC 5 Chicago",
+      "guid": "CBMivgFBVV95cUxQYmtDUGliZVljSUhON21XMkUtWjVDY2l4YjkwMlpRc1lta3NHYVh1NzBJN0dSYkxnTjJKTHk3Q1FzZ3pJaHNUdVdDM2VWTWhNMHhxeW53T3dnWFFpUHhjbUNObXpkQTd6a3BjUDVwenZCd0J5YzJ1cDlCMDVJbVJsZ1ozZmdHc2c1N3A1VlJMT2MwSzFHck1JaHNmaTVLRkZnVklmQk5oMl9JRDRqTkxVSC1fY2xWNHFJWExrY1p30gHGAUFVX3lxTE85S2JnbG1MN1pBUFFFSDczcXg0S1VONFJjTGtGR29aWkx5T3JJTFNlMGctUUJjZlJjQ2lISng4R3Q2eDc4dDBaVFFEUElHZ2FJOGpNbkl0eERoekJSYmRBWmx0aDlFdWo4RzNuQVZSSWZzN1pkTHViUGZ5QWF4RXdhWVFQNE9LbC1wV0JUUFNZakU3TUxOZUlfU2ZRWkY5dlY4S0t2XzdaWlgwZVh0UmR4d3FNU3FQM3lwcVFVRGF5bVJsdnp1dw"
+    },
+    {
+      "title": "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5",
+      "source": "CBS News",
+      "published_at": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "summary": "Trump blames the Federal Reserve for stocks slumping. Is he right? CBS News",
+      "guid": "CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI"
     },
     {
       "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ",
@@ -63,28 +79,12 @@
       "guid": "CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn"
     },
     {
-      "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
-      "source": "Bloomberg.com",
-      "published_at": "Wed, 30 Dec 2026 21:13:19 GMT",
-      "summary": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap Bloomberg.com",
-      "guid": "CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI"
-    },
-    {
-      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-      "source": "Reuters",
-      "published_at": "Wed, 30 Dec 2026 20:50:41 GMT",
-      "summary": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern Reuters",
-      "guid": "CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk"
-    },
-    {
-      "title": "Global, Wall Street shares slip ahead of Federal Reserve minutes - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQczdydE5nZE5rQTNNNENCcm5fNmhTZWZXSDRTbV95QlRnOWExVGs2dTBUM1IwZTEtS0ExdEVheGpuRF9EejlGWmVYSHJrdDROQzk2MXYteUpSODYwUGd0X01CTU1Jc0JIUXJ6WFc0aFNIekdhLWtZdi0zTlhhZlR2ZG9MMTJtc1ZJQXFfNkZ4ZWd2VnFBMmlIZDN4c01fRWxoRXFkQldzUFg?oc=5",
-      "source": "Yahoo Finance",
-      "published_at": "Wed, 30 Dec 2026 16:12:04 GMT",
-      "summary": "Global, Wall Street shares slip ahead of Federal Reserve minutes Yahoo Finance",
-      "guid": "CBMiqAFBVV95cUxQczdydE5nZE5rQTNNNENCcm5fNmhTZWZXSDRTbV95QlRnOWExVGs2dTBUM1IwZTEtS0ExdEVheGpuRF9EejlGWmVYSHJrdDROQzk2MXYteUpSODYwUGd0X01CTU1Jc0JIUXJ6WFc0aFNIekdhLWtZdi0zTlhhZlR2ZG9MMTJtc1ZJQXFfNkZ4ZWd2VnFBMmlIZDN4c01fRWxoRXFkQldzUFg"
+      "title": "The Fed Hiked Rates Again, and History Says Stocks Often Wobble. Here's What the Smartest Investors Are Doing Right Now. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbVdXcXpLWFpqSU5WMmZRc1FkNmJaUWg0MEk2N3c1eWhBRUQ3NFJRaFZjbWx3SUR6elh6ZnlFZVowM1FwSnZqdkV2cVpsNklVOVhlTEVmaDJKdFhqTi1uMkN2TkdYblh5Uy0xYnJjeHhsTDdiRWFmRm5melFXM28xM0ozaGlUSk9GbDYzTHE5YnNvbTBqTUJ2Z0M4Y2kzZldTRGhLMWZuSGozTGlBVmgzSzdQWC1RS0Jqd3huNFlEdXVEYmFfbkZkTGdFV3Q5RlhFX0FVb3VRUlcyaTlnT1RXMFFmemd3U3FFa1Jxek5mejc?oc=5",
+      "source": "The Motley Fool",
+      "published_at": "Wed, 30 Dec 2026 22:45:02 GMT",
+      "summary": "The Fed Hiked Rates Again, and History Says Stocks Often Wobble. Here's What the Smartest Investors Are Doing Right Now. The Motley Fool",
+      "guid": "CBMi8AFBVV95cUxNbVdXcXpLWFpqSU5WMmZRc1FkNmJaUWg0MEk2N3c1eWhBRUQ3NFJRaFZjbWx3SUR6elh6ZnlFZVowM1FwSnZqdkV2cVpsNklVOVhlTEVmaDJKdFhqTi1uMkN2TkdYblh5Uy0xYnJjeHhsTDdiRWFmRm5melFXM28xM0ozaGlUSk9GbDYzTHE5YnNvbTBqTUJ2Z0M4Y2kzZldTRGhLMWZuSGozTGlBVmgzSzdQWC1RS0Jqd3huNFlEdXVEYmFfbkZkTGdFV3Q5RlhFX0FVb3VRUlcyaTlnT1RXMFFmemd3U3FFa1Jxek5mejc"
     }
   ]
 }
